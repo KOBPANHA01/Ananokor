@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget id="kh.khqr.pay" version="1.3.0" xmlns="http://www.w3.org/ns/widgets" xmlns:android="http://schemas.android.com/apk/res/android">
+    <name>KHQR Pay</name>
+    <description>KHQR Pay — ទទួលប្រាក់តាម Bakong KHQR (Node.js ដំណើរការផ្ទាល់ក្នុងម៉ាស៊ីន)</description>
+    <author email="you@example.com">KHQR Pay</author>
+    <content src="index.html" />
+    <access origin="*" />
+    <allow-navigation href="*" />
+    <preference name="android-minSdkVersion" value="24" />
+    <preference name="AndroidXEnabled" value="true" />
+    <preference name="loadUrlTimeoutValue" value="60000" />
+    <platform name="android">
+        <allow-intent href="market:*" />
+    </platform>
+</widget>

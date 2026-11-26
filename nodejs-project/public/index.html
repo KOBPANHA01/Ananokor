@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a9cb0"><link rel="manifest" href="/manifest.webmanifest?v=3"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="shortcut icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="__SITE_TITLE__">
+<title>__SITE_TITLE__</title>
+<link rel="preload" href="/fonts/NunitoSans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;600;700&family=Kantumruy+Pro:wght@400;600;700&family=Battambang:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Nunito Sans Local";font-weight:200 1000;font-style:normal;font-display:swap;src:url(data:font/woff;base64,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) format("woff"),url(/fonts/NunitoSans.ttf) format("truetype")}
+:root{--f:"Nunito Sans Local","Nunito Sans","Noto Sans Khmer",system-ui,sans-serif;--ink:#0f172a;--mut:#667085;--line:#e4e7ec;--bg:#f2f3f5;--card:#fff;--red:#14879f;--red2:#0f6f8c;--ok:#12803c}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{background:#0a5a78 linear-gradient(180deg,#0a9cb0 0%,#14879f 30%,#0f6f8c 70%,#0a5a78 100%) fixed no-repeat;min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f);min-height:100vh;display:flex;flex-direction:column;align-items:center;-webkit-tap-highlight-color:transparent}
+main{width:100%;max-width:460px;padding:0 16px 24px;margin-top:28px}
+button{font:inherit}
+:focus-visible{outline:3px solid rgba(31,138,91,.45);outline-offset:2px}
+.card{background:var(--card);border-radius:24px;box-shadow:0 20px 40px -14px rgba(16,24,40,.22);padding:22px}
+.go{width:100%;border:0;border-radius:16px;background:var(--red);color:#fff;font-weight:800;font-size:18px;min-height:56px;padding:0 18px;cursor:pointer;box-shadow:0 12px 24px -10px rgba(31,138,91,.7);transition:transform .12s,background .15s}
+.go:active{background:var(--red2);transform:scale(.985)}.go:disabled{opacity:.6}
+.ghost{width:100%;margin-top:10px;border:0;border-radius:14px;background:#fff;color:var(--ink);font-weight:700;padding:13px;cursor:pointer;text-align:center;display:block;text-decoration:none}
+.err{color:var(--red2);font-size:14px;margin-top:12px;min-height:1px}
+.c{text-align:center}.big{font-size:32px;font-weight:800;margin:0}.mer{color:var(--mut);font-size:14px;margin:0}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--ok);color:#fff;font-size:48px;line-height:84px;margin:6px auto 14px}.xx{background:#98a2b3}
+footer{color:var(--mut);width:100%;margin-top:auto;padding:18px 16px;font-size:12px;line-height:1.6;text-align:center}footer b{color:var(--ink)}
+
+/* ===== KHQR Card — តាម KHQR Branding Guideline =====
+   សមាមាត្រ 20:29 · header 12% · margin ឆ្វេង-ស្តាំ 10% · margin លើ-ក្រោម 8% (នៃកម្ពស់)
+   ឈ្មោះ 3% · ទឹកប្រាក់ 6.5% · រូបិយប័ណ្ណ 3% · Nunito Sans · align ឆ្វេង · shadow 0 0 16 #000 10% */
+.kwrap{--cw:min(256px,calc(100vw - 96px));--u:calc(var(--cw)*.0145);display:flex;flex-direction:column;align-items:center}
+.kcard{position:relative;width:var(--cw);height:calc(var(--cw)*1.45);background:#fff;border-radius:calc(var(--u)*6);box-shadow:0 4px 18px rgba(0,0,0,.14);overflow:hidden;font-family:var(--f);text-align:left;letter-spacing:0;line-height:normal}
+.kh{position:relative;height:calc(var(--u)*12);background:#E1232E;display:flex;align-items:center;justify-content:center;color:#fff}
+.kh::after{content:"";position:absolute;right:0;top:100%;width:0;height:0;border-top:calc(var(--u)*5.8) solid #E1232E;border-left:calc(var(--u)*5.8) solid transparent}
+.klogo{font-weight:800;font-size:calc(var(--u)*4.4);letter-spacing:.08em;line-height:1}
+#klogoImg{height:calc(var(--u)*4.4);display:none}
+.ki{height:calc(var(--u)*22);padding:0 calc(var(--u)*10);display:flex;flex-direction:column;justify-content:center;gap:calc(var(--u)*.8);border-bottom:1px dashed #bdbdbd}
+.kn,.ka,.ka b,.ka span{font-family:"Nunito Sans Local","Nunito Sans","Noto Sans Khmer",sans-serif}
+.kn{font-size:calc(var(--u)*3);line-height:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#111;font-weight:400;letter-spacing:0}
+.ka{display:flex;align-items:baseline;gap:calc(var(--u)*.6);line-height:normal;white-space:nowrap}
+.ka b{font-size:calc(var(--u)*6.5);font-weight:800;color:#000;letter-spacing:0}
+.ka span{font-size:calc(var(--u)*2.7);color:#111;font-weight:600}
+.kq{position:relative;margin:calc(var(--u)*8) 0 0 calc(var(--u)*10);width:calc(100% - var(--u)*20)}
+.kq img{display:block;width:100%;height:auto;aspect-ratio:1/1}
+.ks{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(var(--u)*10.2);height:calc(var(--u)*10.2);border-radius:50%;background:transparent;border:0;box-sizing:border-box;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:calc(var(--u)*4.2);line-height:1}
+.ks img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+/* ព័ត៌មានបន្ថែម ត្រូវនៅក្រៅកាត */
+.exp{display:flex;align-items:center;gap:8px;margin:14px 0 0;font-size:14px;color:var(--mut)}
+.exp b{font-variant-numeric:tabular-nums;color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;background:#f0a500;animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.25}}
+.kwrap .ghost{width:auto}
+.kwrap .note-t{margin:10px 0 0;font-size:14px;color:var(--mut);word-break:break-word;width:100%;text-align:center}
+.how{width:min(100%,360px);margin-top:18px;font-size:14px;color:var(--mut)}
+.how h3{margin:0 0 4px;font-size:15px;color:var(--ink)}
+.how ol{margin:0;padding-left:20px}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50;animation:fade .2s ease}
+.pop{background:#fff;border-radius:22px;width:100%;max-width:340px;padding:30px 22px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35);animation:pop .4s cubic-bezier(.2,1.25,.4,1)}
+.pop h2{margin:14px 0 2px;font-size:20px;font-weight:800;color:var(--ok)}
+.pop .pa{font-size:34px;font-weight:800;margin:6px 0 14px;letter-spacing:0}
+.okc{width:84px;height:84px;margin:0 auto;border-radius:50%;background:var(--ok);display:flex;align-items:center;justify-content:center;animation:ring .9s ease-out}
+.okc svg{width:46px;height:46px}
+.okc path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .45s .25s ease forwards}
+.rows{border-top:1px dashed #cfd3da;margin:0 0 16px;padding-top:12px;font-size:14px}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:3px 0;text-align:left}
+.rows span{color:var(--mut)}.rows b{font-weight:700;text-align:right;word-break:break-word}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(20px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(18,128,60,.45)}100%{box-shadow:0 0 0 28px rgba(18,128,60,0)}}
+.sl{margin-top:14px;text-align:center;font-size:12px;color:var(--mut);letter-spacing:.02em}
+
+
+.exp2{margin:14px 0 0;font-size:16px;color:var(--mut);text-align:center}
+.exp2 b{font-weight:600;font-variant-numeric:tabular-nums}
+.acts{display:flex;gap:10px;width:100%;margin-top:16px}
+.acts .ghost{flex:1;margin:0;font-size:14px;padding:12px 8px}
+#vQr{position:fixed;inset:0;z-index:40;background:rgba(8,22,45,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);overflow-y:auto;padding:24px 16px;display:flex;flex-direction:column;align-items:center;animation:fade .2s ease}
+#vQr::before,#vQr::after{content:"";flex:1 0 0}
+#vQr .card,#vQr .acts{width:100%;max-width:320px}
+#vQr .card{position:relative;padding-top:54px;padding-bottom:54px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.kh #expRow{position:absolute;right:calc(var(--u)*7);top:50%;transform:translateY(-50%);margin:0;color:#fff;font-size:calc(var(--u)*3.4);line-height:1;font-weight:700;letter-spacing:.02em}.kh #expRow b{font-weight:700;font-variant-numeric:tabular-nums;color:#fff}
+#vQr .x{position:absolute;top:12px;right:12px;z-index:2;width:34px;height:34px;border:0;border-radius:50%;background:#eef2f7;color:#0b2f5b;font-size:20px;line-height:1;cursor:pointer}
+body.qrmode{overflow:hidden}
+
+/* ===== ទំព័រដើម v2: អេក្រង់ក្រហម KHQR ពេញ · លេខទឹកប្រាក់ធំជាវីរបុរស · ប៊ូតុងកែវ (glass) ===== */
+body.sheet{overflow:hidden}
+#vForm{position:fixed;inset:0;z-index:30;overflow-y:auto;overscroll-behavior:contain;border-radius:0;box-shadow:none;color:#fff;
+  padding:0 20px max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;isolation:isolate;
+  background:
+   linear-gradient(to bottom,rgba(10,156,176,0) calc(100% - 64px),#0a9cb0 100%),
+   radial-gradient(120% 45% at 100% 24%,rgba(255,255,255,.2),transparent 55%),
+   radial-gradient(90% 50% at 0% 100%,rgba(0,40,70,.55),transparent 60%),
+   linear-gradient(180deg,#0a9cb0 0%,#14879f 34%,#0f6f8c 72%,#0a5a78 100%)}
+/* សញ្ញាសម្គាល់: រង្វង់ធំៗ និងជ្រុងកាត KHQR កាត់ជ្រុង */
+#vForm::before{content:"";position:absolute;z-index:-1;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 0 0 46px rgba(255,255,255,.035),inset 0 0 0 47px rgba(255,255,255,.14),0 0 0 70px rgba(255,255,255,.03);pointer-events:none}
+#vForm::after{content:"";position:absolute;z-index:-1;left:0;bottom:0;width:0;height:0;border-bottom:150px solid rgba(255,255,255,.07);border-right:150px solid transparent;pointer-events:none}
+#vForm>*{position:relative;width:100%;max-width:440px}
+.sh{margin:0;padding-top:max(20px,env(safe-area-inset-top));display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.sh .ctitle{margin:0;font-size:15px;font-weight:700;color:rgba(255,255,255,.88)}
+.tools{display:flex;align-items:center;gap:10px}
+.qbtn{width:54px;height:54px;border:0;border-radius:18px;background:#fff;color:#14879f;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 14px 28px -10px rgba(0,30,50,.7);transition:transform .12s,opacity .15s}
+.qbtn:active{transform:scale(.93)}.qbtn:disabled{opacity:.6}
+.inst{border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px;cursor:pointer;white-space:nowrap}
+.inst:active{background:rgba(255,255,255,.3)}
+.ioshint{margin:10px 0 0;font-size:13px;color:#fff;background:rgba(0,0,0,.22);border-radius:14px;padding:9px 12px}
+.mb{display:flex;flex-direction:row;align-items:center;gap:14px;margin:18px 0 26px;color:#fff}
+.av{width:60px;height:60px;border-radius:50%;background:#fff;color:#14879f;font-weight:900;font-size:28px;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 0 5px rgba(255,255,255,.22),0 14px 26px -10px rgba(0,30,50,.7)}
+.mb b{font-size:26px;font-weight:900;line-height:1.1;letter-spacing:-.015em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.panel{flex:1;display:flex;flex-direction:column;min-height:0;padding:0}
+#mode{display:none}
+#seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:0 0 30px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:20px}
+#seg button{border:0;background:none;border-radius:16px;padding:13px 8px;font-weight:800;font-size:16px;color:rgba(255,255,255,.85);cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+#seg button.on{background:#fff;color:#1a7f45;box-shadow:0 10px 20px -10px rgba(0,30,50,.7)}
+#vForm label{display:block;font-size:14px;font-weight:700;color:rgba(255,255,255,.8);margin:0 0 2px}
+#vForm .amt{display:flex;align-items:baseline;gap:12px;border:0;border-bottom:3px solid rgba(255,255,255,.3);border-radius:0;padding:2px 0 8px;background:none;transition:border-color .2s,box-shadow .2s}
+#vForm .amt:focus-within{border-bottom-color:#fff;box-shadow:0 14px 22px -16px rgba(255,255,255,.9)}
+#vForm .amt span{font-size:40px;font-weight:800;color:rgba(255,255,255,.85);margin:0}
+#vForm .amt input{flex:1;width:100%;min-width:0;max-width:none;border:0;outline:0;background:transparent;color:#fff;font:inherit;font-size:84px;font-weight:900;letter-spacing:-.04em;line-height:1.05;padding:0;text-align:left;font-variant-numeric:tabular-nums;text-shadow:0 8px 28px rgba(0,40,70,.35);caret-color:#fff}
+#vForm .amt input::placeholder{color:rgba(255,255,255,.35)}
+#vForm .chips{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:10px;margin:22px 0 24px}
+#vForm .chips button{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;border-radius:999px;padding:11px 18px;font-weight:800;font-size:16px;cursor:pointer;transition:background .12s,transform .12s}
+#vForm .chips button:active{background:rgba(255,255,255,.34);transform:scale(.95)}
+#vForm .go{margin-top:auto;min-height:64px;border-radius:22px;background:#fff;color:#1a7f45;font-size:20px;font-weight:900;letter-spacing:.01em;box-shadow:0 22px 36px -14px rgba(0,30,50,.8),inset 0 -3px 0 rgba(31,138,91,.18)}
+#vForm .go:active{background:#e3f3ea;transform:scale(.985)}
+#vForm .err{color:#fff;background:rgba(0,0,0,.22);border-radius:12px;padding:0;margin-top:12px;font-size:14px}
+#vForm .err:not(:empty){padding:9px 12px}
+.kp{display:none}
+/* កាត QR: ផ្ទៃក្រោយក្រហមងងឹត */
+#vQr{background:rgba(0,28,48,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#vQr .stsw{display:none}
+#vQr .x{background:#eaf6ef;color:#1a7f45}
+@media (max-height:640px){#vForm .amt input{font-size:64px}.mb{margin:10px 0 16px}#seg{margin-bottom:18px}}
+@media (prefers-reduced-motion:no-preference){#vForm .mb,#vForm #seg,#vForm #amtBox,#vForm .go{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+#vForm #seg{animation-delay:.06s}#vForm #amtBox{animation-delay:.12s}#vForm .go{animation-delay:.2s}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+
+/* ===== ទំព័រ KHQR របស់ខ្ញុំ (រចនាបែប Bakong) ===== */
+#vQr{display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 16px) 20px calc(env(safe-area-inset-bottom,0px) + 28px);overflow-y:auto;overscroll-behavior:contain;color:#fff;animation:fade .2s ease;
+ -webkit-backdrop-filter:none;backdrop-filter:none;
+ background:radial-gradient(120% 45% at 100% 24%,rgba(255,255,255,.2),transparent 55%),
+  radial-gradient(90% 50% at 0% 100%,rgba(0,40,70,.55),transparent 60%),
+  linear-gradient(180deg,#0a9cb0 0%,#14879f 34%,#0f6f8c 72%,#0a5a78 100%)}
+#vQr::before,#vQr::after{content:none}
+.qh{display:flex;align-items:center;gap:12px;width:100%;max-width:420px;margin:0 auto}
+.qback{flex:none;width:42px;height:42px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.qback:active{background:rgba(255,255,255,.32)}
+.qt{margin:0;display:flex;align-items:center;gap:8px;font-size:21px;font-weight:800;line-height:1.3;color:#fff}
+.qav{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;background:#fff;color:#14879f;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;box-shadow:0 0 0 4px rgba(255,255,255,.22),0 8px 16px -8px rgba(0,30,50,.7)}
+#vQr .kwrap{--cw:min(340px,calc(100vw - 48px));--u:calc(var(--cw)*.0145);margin:auto;padding:22px 0 8px;width:var(--cw)}
+#vQr .kcard{box-shadow:0 0 0 7px rgba(255,255,255,.2),0 0 60px rgba(255,255,255,.28),0 28px 60px -12px rgba(0,28,48,.75)}
+html:has(body.qrmode){background:#0a5a78 linear-gradient(180deg,#0a9cb0 0%,#14879f 30%,#0f6f8c 70%,#0a5a78 100%) fixed no-repeat}
+/* លុបបន្ទះក្រហមខាងក្រោម: ផ្ទៃបៃតងគ្របដល់បាតអេក្រង់ */
+body{background-color:#0a5a78}#vForm,.py{min-height:100vh;min-height:100dvh}
+.qnote{margin:14px 0 0;width:100%;text-align:center;font-size:14px;color:#fff;word-break:break-word}
+.qwarn{margin:14px 0 0;width:100%;font-size:13px;line-height:1.5;color:#fff;background:rgba(0,40,70,.35);border-radius:12px;padding:9px 12px}
+.qacts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%;margin-top:30px}
+.qa{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-size:13px;font-weight:700;line-height:1.35}
+.gbtn{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer;border:1px solid rgba(255,255,255,.4);background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.42),rgba(255,255,255,.12));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 18px -8px rgba(0,0,0,.4);transition:transform .12s}
+.gbtn:active{transform:scale(.93)}.gbtn:disabled{opacity:.55}
+.av,.qav{background:none;object-fit:contain;border-radius:22%}.av{box-shadow:0 14px 26px -10px rgba(0,30,50,.7)}.qav{box-shadow:0 8px 16px -8px rgba(0,30,50,.7)}
+.bso{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;z-index:60;animation:fade .2s ease}.bso[hidden]{display:none}
+.bs{width:100%;max-width:520px;margin:0 auto;background:#fff;border-radius:28px 28px 0 0;padding:34px 18px 0;animation:bsup .28s cubic-bezier(.2,.9,.3,1);text-align:center}
+@keyframes bsup{from{transform:translateY(100%)}}
+.bs h3{margin:0;font-size:19px;font-weight:800;line-height:1.5;color:#1b3358}
+.bst{display:inline-flex;gap:6px;margin-top:14px}.bst button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px;font:700 14px var(--f);color:var(--mut)}.bst button.on{border-color:var(--red);color:var(--red);background:#eaf6ef}
+.bsa{display:flex;align-items:center;justify-content:center;gap:8px;height:96px;margin-top:6px;font-size:52px;font-weight:700;color:var(--ink)}
+.bsa #bsSym{color:#c4c7cc;font-size:44px}.bsa.has #bsSym{color:var(--ink)}
+.bsc{width:3px;height:62px;background:var(--red);border-radius:2px;animation:bsb 1s steps(1) infinite}@keyframes bsb{50%{opacity:0}}
+.bse{min-height:20px;color:var(--red);font-size:13px;font-weight:700}
+.bsok{display:block;width:100%;border:0;border-radius:14px;height:56px;background:var(--red);color:#fff;font:800 19px var(--f);margin-top:6px}.bsok:disabled{background:#9a9a9a}
+.bkp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 7px;background:#d1d3d9;margin:18px -18px 0;padding:10px 8px calc(10px + env(safe-area-inset-bottom))}
+.bkp button{height:54px;border:0;border-radius:9px;background:#fff;font:600 27px var(--f);color:#000;box-shadow:0 1px 0 rgba(0,0,0,.35)}.bkp button:active{background:#e9eaee}.bkp button.nb{background:none;box-shadow:none}
+.kh #expRow{display:none!important}   /* មិនបង្ហាញនាទីផុតកំណត់លើកាត · កំណត់ម៉ោងនៅដំណើរការធម្មតា */
+/* ក្បាលទំព័រ បែប Banking App: ឈ្មោះម៉ាក + Logo | ប៊ូតុង · ជួរក្រោម: រូបតំណាង + ពាក្យ "សួស្តី" */
+#vForm .sh{min-height:0;padding-top:max(18px,env(safe-area-inset-top));margin-top:4px}
+#vForm .sh .ctitle{font:700 30px/1.15 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:#fff;letter-spacing:0;margin:0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.blogo{width:50px;height:50px;border-radius:14px;object-fit:contain;flex:none;filter:drop-shadow(0 6px 10px rgba(0,30,50,.45))}
+#vForm .qbtn{width:48px;height:48px;border-radius:15px}#vForm .qbtn img{width:30px;height:30px}
+#vForm .mb{gap:14px;margin:22px 0 24px}
+#vForm .mb .av{width:68px;height:68px;border-radius:50%;background:#fff;color:#14879f;font:800 30px/1 "Kantumruy Pro","Noto Sans Khmer",var(--f);box-shadow:0 0 0 3px rgba(255,255,255,.35),0 12px 22px -10px rgba(0,30,50,.7);object-fit:initial}
+.gt{display:flex;flex-direction:column;gap:2px;min-width:0}
+#vForm .mb .gt b{font:700 21px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f);letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gt small{display:flex;align-items:center;gap:4px;font:600 16px/1.4 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:rgba(255,255,255,.92)}
+/* កាតសរុបប្រាក់ទទួលបាន (កត់ត្រាលើឧបករណ៍នេះ) */
+.wb{display:flex;align-items:center;gap:16px;margin:0 0 22px;padding:16px 18px;border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.38);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 16px 32px -16px rgba(0,30,50,.6),inset 0 1px 0 rgba(255,255,255,.25);color:#fff}
+.wr{position:relative;flex:none;width:92px;height:92px;border-radius:50%;border:7px solid #fff;border-top-color:rgba(255,255,255,.3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.wr small{font:700 13px/1.2 "Kantumruy Pro","Noto Sans Khmer",var(--f)}
+.wt{flex:1;min-width:0;text-align:right}
+.wh{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-bottom:6px}
+.wh span{font:600 15px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f)}
+.eye{width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}.eye:active{background:rgba(255,255,255,.36)}
+.wn{display:flex;align-items:center;justify-content:flex-end;gap:6px;line-height:1.25;height:34px}
+.wn b{font:700 24px/1.2 var(--f);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:visible;text-overflow:clip}
+.wn i{font:normal 700 24px/1 var(--f);flex:none;width:20px;min-width:20px;text-align:center}
+.wn #wbKs{font-family:"Noto Sans Khmer","Kantumruy Pro","Khmer OS Battambang","Khmer UI",sans-serif;font-weight:600;font-size:26px;line-height:1;width:20px;text-align:center;-webkit-text-stroke:0;text-rendering:geometricPrecision}
+.wn.z i{opacity:.45}
+.wn #wbUs{font-size:21px;font-weight:700;line-height:1;width:20px;text-align:center}
+/* ទំព័រដើម: លាក់ទម្រង់បញ្ចូលទឹកប្រាក់ (USD/៛, ចំនួន, ប៊ូតុងបង្កើត QR) · បង្កើត QR តាមប៊ូតុង Q ហើយកំណត់ទឹកប្រាក់ក្នុងផ្ទាំង "កំណត់ចំនួនទឹកប្រាក់" */
+#vForm .panel>:not(#err){display:none!important}
+#vForm .err:empty{display:none}
+/* លាក់ទឹកប្រាក់: បង្ហាញជាប្រអប់ព្រិលៗ ដូច App ធនាគារ */
+.wn.hid b{display:inline-block;width:138px;height:32px;margin:2px 0;border-radius:14px;background:rgba(255,255,255,.34);filter:blur(5px);overflow:visible}
+.wt .wn.hid:last-child i{opacity:.45}
+/* ប៊ូតុងមុខងារ (grid បែប Banking App) */
+.hg{display:grid;gap:12px;margin:0 0 12px}.hg2{grid-template-columns:1fr 1fr}.hg3{grid-template-columns:repeat(3,1fr)}
+.hx{position:relative;display:flex;align-items:center;border:1.5px solid rgba(255,255,255,.4);border-radius:24px;background:linear-gradient(140deg,rgba(255,255,255,.24),rgba(255,255,255,.1) 55%,rgba(255,255,255,.16));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 14px 26px -16px rgba(0,30,50,.6);color:#fff;font:700 15px/1.25 "Kantumruy Pro","Noto Sans Khmer",var(--f);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,background .15s;padding:0}
+.hx:active{transform:scale(.96);background:rgba(255,255,255,.3)}
+.hx2{height:58px;gap:12px;padding:0 14px;justify-content:flex-start}.hx2 span{font-size:16px;text-align:left}
+.hx3{flex-direction:column;justify-content:center;gap:10px;height:96px;padding:6px 4px}.hx3 span{text-align:center;font-size:15px}.hx3 span.sm{font-size:12.5px}
+.hxt{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(0,18,32,.82);color:#fff;font:600 14px/1.4 "Kantumruy Pro","Noto Sans Khmer",var(--f);padding:11px 18px;border-radius:999px;z-index:70;max-width:calc(100vw - 40px);text-align:center;animation:fade .2s ease}
+.hxt[hidden]{display:none}
+.hx span{white-space:nowrap}
+.hq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;box-sizing:border-box;width:100%;max-width:100%;min-width:0;overflow:hidden;margin:0 0 12px;padding:16px 8px 12px;border:1.5px solid rgba(255,255,255,.4);border-radius:24px;background:linear-gradient(140deg,rgba(255,255,255,.24),rgba(255,255,255,.1) 55%,rgba(255,255,255,.16));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 14px 26px -16px rgba(0,30,50,.6)}
+.hy{display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;padding:0;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;font:700 13px/1.25 "Kantumruy Pro","Noto Sans Khmer",var(--f);transition:transform .12s}
+.hy:active{transform:scale(.95)}
+.hy i{display:flex;align-items:center;justify-content:center;width:100%;max-width:64px;aspect-ratio:1;border-radius:18px;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.hy{min-width:0;font-size:12px}.hy span{text-align:center;white-space:normal;word-break:keep-all;overflow-wrap:anywhere;font-size:12px;line-height:1.25}
+#vForm .sh{padding-top:calc(max(18px,env(safe-area-inset-top)) + 44px)}
+#vForm .mb{margin-top:30px}
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none}
+body{position:relative;touch-action:pan-y pinch-zoom}
+main,#vForm{max-width:100%;min-width:0;overflow-x:clip}
+.hg2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hg3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hx{min-width:0;box-sizing:border-box}.hx2{padding:0 10px;gap:8px}.hx2 span{font-size:15px}.hx3 span{white-space:normal}
+#vForm .sh{position:sticky;top:-44px;z-index:40;padding-bottom:12px;margin-left:auto;margin-right:auto;background:linear-gradient(to bottom,#0a9cb0 80%,rgba(10,156,176,0));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#vForm .mb{margin-top:18px}
+#vForm>*{flex-shrink:0}
+#vForm .hq{overflow:visible;flex:none;margin-bottom:28px}
+#vForm{padding-top:calc(max(18px,env(safe-area-inset-top)) + 106px)}
+#vForm>.sh{position:fixed;top:0;left:0;right:0;width:auto;max-width:none;margin:0;z-index:60;box-sizing:border-box;padding-left:20px;padding-right:20px;padding-top:calc(max(18px,env(safe-area-inset-top)) + 44px);padding-bottom:12px;transform:translateZ(0);background:linear-gradient(to bottom,#0a9cb0 80%,rgba(10,156,176,0));-webkit-backdrop-filter:none;backdrop-filter:none}
+#vForm>.sh>*{max-width:440px}
+@media (min-width:480px){#vForm>.sh{padding-left:calc(50% - 220px);padding-right:calc(50% - 220px)}}
+#vForm{padding-top:calc(max(18px,env(safe-area-inset-top)) + 96px)}
+#vForm .sh .ctitle{font-size:24px}
+#vForm .blogo{width:40px;height:40px;border-radius:50%;filter:none;box-shadow:0 3px 8px rgba(0,30,50,.35)}
+#vForm .brand{gap:10px}
+#vForm .tools{gap:16px}
+#vForm .qbtn{width:34px;height:34px;border-radius:10px}#vForm .qbtn img{width:22px;height:22px}
+.bell{position:relative;display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bell:active{transform:scale(.92)}
+.bdot{position:absolute;top:1px;right:3px;width:11px;height:11px;border-radius:50%;background:#ff1f1f;box-shadow:0 0 0 2px #fff}
+.bdot[hidden]{display:none}
+#vForm .mb{gap:12px;margin:18px 0 24px}
+#vForm .mb .av{width:42px;height:42px;font-size:20px;box-shadow:0 0 0 2px rgba(255,255,255,.35),0 6px 12px -6px rgba(0,30,50,.6)}
+#vForm .mb .gt{gap:0}
+#vForm .mb .gt b{font-size:16px;line-height:1.35;font-weight:700}
+#vForm .mb .gt small{font-size:13px;line-height:1.4;font-weight:700;gap:6px}
+#vForm .mb .gt small svg{width:12px;height:12px}
+#vForm{padding-bottom:calc(max(24px,env(safe-area-inset-bottom)) + 96px)}
+.bnav{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));width:min(440px,calc(100% - 24px));display:flex;align-items:center;gap:10px;z-index:45}
+.bpill{flex:1;min-width:0;display:flex;justify-content:space-between;gap:2px;padding:6px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:rgba(6,70,40,.42);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 14px 28px -14px rgba(0,30,14,.7)}
+.bi{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;border:0;border-radius:999px;background:none;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;font:700 12.5px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f);transition:background .15s,transform .12s}
+.bi.on{background:rgba(255,255,255,.3)}
+.bi:active{transform:scale(.95)}
+.bi span{white-space:nowrap}
+.beta{position:absolute;top:2px;right:6px;font:700 10px/1 "Kantumruy Pro","Noto Sans Khmer",var(--f);font-style:normal;color:#fff}
+.rdot{position:absolute;top:6px;right:calc(50% - 20px);width:11px;height:11px;border-radius:50%;background:#ff1f1f;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+.bbot{flex:none;display:flex;align-items:center;justify-content:center;width:62px;height:62px;padding:0;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);background:rgba(6,70,40,.42);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);cursor:pointer;-webkit-tap-highlight-color:transparent;box-shadow:0 14px 28px -14px rgba(0,30,14,.7)}
+.bbot:active{transform:scale(.94)}
+body.qrmode .bnav{display:none}
+.scn{position:fixed;inset:0;z-index:100;background:#0b0b0e;color:#fff;overflow:hidden;font-family:"Kantumruy Pro","Noto Sans Khmer",var(--f)}
+.scn[hidden]{display:none}
+.scv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scs{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.45),transparent 22%,transparent 55%,rgba(0,0,0,.55))}
+.sch{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:10px;padding:calc(max(14px,env(safe-area-inset-top)) + 4px) 14px 0}
+.sch h2{margin:0;font-size:19px;font-weight:700;color:#fff;flex:0 1 auto}
+.scb{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;flex:none}
+.sci{background:none;border:0;padding:4px;display:flex;cursor:pointer;flex:none}
+.scl{margin-left:auto;width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none}
+.scf{position:absolute;left:50%;top:25%;width:min(72vw,320px);aspect-ratio:1;transform:translateX(-50%)}
+.scf i{position:absolute;width:26%;height:26%;border:5px solid #ffc107}
+.scf .c1{left:0;top:0;border-right:0;border-bottom:0;border-top-left-radius:26px}
+.scf .c2{right:0;top:0;border-left:0;border-bottom:0;border-top-right-radius:26px}
+.scf .c3{left:0;bottom:0;border-right:0;border-top:0;border-bottom-left-radius:26px}
+.scf .c4{right:0;bottom:0;border-left:0;border-top:0;border-bottom-right-radius:26px}
+.scln{position:absolute;left:6%;right:6%;top:6%;height:2px;background:linear-gradient(90deg,transparent,#ffc107,transparent);animation:scmv 2.200s ease-in-out infinite alternate}
+@keyframes scmv{to{top:92%}}
+.scp{position:absolute;left:0;right:0;top:calc(25% + min(72vw,320px) + 28px);text-align:center;padding:0 24px}
+.scp p{margin:0 0 12px;font-size:17px;font-weight:700}
+.scg{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 11px;max-width:330px;margin:0 auto}
+.ql{width:34px;height:34px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:Arial,sans-serif;line-height:1;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.ql img{width:100%;height:100%;object-fit:cover}
+.scc{position:absolute;left:0;right:0;bottom:calc(max(20px,env(safe-area-inset-bottom)) + 26px);display:flex;justify-content:center;gap:56px}
+.scc>div{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.scr{width:58px;height:58px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.scr.on{background:rgba(255,193,7,.6)}
+.sct{position:absolute;left:50%;bottom:calc(max(20px,env(safe-area-inset-bottom)) + 140px);transform:translateX(-50%);max-width:86%;padding:10px 16px;border-radius:14px;background:rgba(0,0,0,.72);font-size:14px;text-align:center}
+.scd{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center}
+.scd[hidden]{display:none}
+.scdc{width:min(100%,440px);box-sizing:border-box;padding:20px 20px calc(max(20px,env(safe-area-inset-bottom)) + 4px);border-radius:24px 24px 0 0;background:#fff;color:#222}
+.scdc h3{margin:0 0 10px;font-size:18px}
+.scdc pre{margin:0 0 16px;max-height:34vh;overflow:auto;white-space:pre-wrap;word-break:break-all;font:13px/1.45 ui-monospace,Menlo,monospace;background:#f3f3f5;border-radius:12px;padding:12px}
+.scda{display:flex;gap:10px}
+.scda button{flex:1;padding:13px;border:0;border-radius:14px;font:700 15px var(--f);cursor:pointer;background:#14879f;color:#fff}
+.scda button+button{background:#eee;color:#222}
+.py{position:fixed;inset:0;z-index:110;display:flex;flex-direction:column;overflow-y:auto;color:#fff;font-family:"Kantumruy Pro","Noto Sans Khmer",var(--f);background:linear-gradient(170deg,#0a9cb0 0%,#12809b 40%,#0a5a78 100%)}
+.py[hidden]{display:none}
+.pyt{flex:none;position:relative;padding-bottom:26px;display:flex;flex-direction:column;align-items:center}
+.pyt .sch{position:relative;width:100%;box-sizing:border-box}
+.pyav{margin-top:26px;width:84px;height:84px;border-radius:50%;background:#4b2a26;display:flex;align-items:center;justify-content:center;font:800 34px/1 Arial,sans-serif;letter-spacing:1px}
+.pynm{margin-top:14px;padding:0 20px;font-weight:700;font-size:15px;text-align:center;text-transform:uppercase;word-break:break-word}
+.pyqa{display:flex;gap:14px;margin-top:20px}
+.pyq{width:62px;height:62px;border-radius:18px;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.18);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;cursor:pointer;font:600 10px/1.2 var(--f)}
+.pyq svg{width:26px;height:26px}
+.pyb{flex:1;min-height:0;display:flex;flex-direction:column;background:linear-gradient(180deg,#0a4a2a,#07381f);padding:14px 0 0}
+.pyr{display:flex;justify-content:space-between;align-items:center;padding:0 18px;font-weight:700;font-size:14px}
+.pyr b{display:flex;align-items:center;gap:8px;font-weight:700}
+.pyc{display:inline-block;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-top:8px solid #fff}
+.pyr2{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:6px 18px 10px;font-weight:700;font-size:14px}
+.pyr2 button{width:34px;height:30px;border:0;border-radius:15px;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.pyk{flex:1;display:flex;flex-direction:column;border-radius:34px 34px 0 0;padding:20px 20px max(16px,env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.06))}
+.pya{display:flex;align-items:center;justify-content:center;gap:6px;height:46px;border-radius:23px;border:1.5px solid #fff;background:rgba(255,255,255,.22);font-size:30px;font-weight:700;position:relative;cursor:pointer}
+.pya .pyz{opacity:1}.pya .pyz.z{opacity:.95}
+.pycu{font-size:22px}
+.pya .pyc2{position:absolute;right:16px}
+.pyg{flex:1;display:grid;grid-template-columns:repeat(3,1fr);margin:10px 0 12px}
+.pyg button{background:none;border:0;border-bottom:1px solid rgba(255,255,255,.28);color:#fff;font:700 26px/1 Arial,sans-serif;min-height:56px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pyg button:nth-child(2),.pyg button:nth-child(5),.pyg button:nth-child(8),.pyg button:nth-child(11){border-left:1px solid rgba(255,255,255,.28);border-right:1px solid rgba(255,255,255,.28)}
+.pyg button:nth-last-child(-n+3){border-bottom:0}
+.pyg button:active{background:rgba(255,255,255,.14)}
+.pygo{height:48px;border-radius:24px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.24);color:#fff;font:700 17px var(--f);cursor:pointer}
+.pygo:disabled{opacity:.6;cursor:default}
+#pyBal{display:inline-block;transition:filter .15s}
+#pyBal.blr{filter:blur(6px);background:rgba(255,255,255,.35);border-radius:8px;padding:0 10px;min-width:72px;text-align:center;user-select:none;-webkit-user-select:none}
+.pyr{cursor:pointer}
+.pys{position:fixed;inset:0;z-index:5;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center}
+.pys[hidden]{display:none}
+.pysc{width:min(100%,440px);border-radius:26px 26px 0 0;overflow:hidden;background:#d9d9dc;padding-bottom:max(14px,env(safe-area-inset-bottom))}
+.pysc h4{margin:0;padding:22px 20px 20px;text-align:center;font-size:18px;font-weight:700;color:#fff;background:linear-gradient(180deg,#0a9cb0,#0f6f8c)}
+.pyi{display:block;width:100%;box-sizing:border-box;margin:0 0 4px;padding:14px 18px;border:0;background:#ebebeb;text-align:left;cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.pyi>div{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pyi>div+div{margin-top:8px}
+.pyi b{font-size:16px;font-weight:700;color:#1b2a4a;letter-spacing:.3px}
+.pyi span{font-size:15px;color:#8f8f94}
+.pyi .bl{font-size:16px;font-weight:700;color:#1b2a4a}
+.pyi.on b.cn,.pyi.on .bl{color:#12809b}
+.pyi .bl.blr{filter:blur(5px);background:rgba(0,0,0,.12);border-radius:6px;padding:0 8px;min-width:50px;text-align:center}
+.pok{position:absolute;inset:0;z-index:8;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(170deg,#0a9cb0,#0a5a78)}
+.pok[hidden]{display:none}
+.pokb{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:calc(max(12px,env(safe-area-inset-top)) + 6px) 14px 10px;background:#ffc107;color:#222;text-align:center;font-size:13px}
+.pokb b{font-size:15px;letter-spacing:.5px}
+.pokc{flex:1;overflow-y:auto;display:flex;flex-direction:column;align-items:center;padding:28px 22px max(20px,env(safe-area-inset-bottom))}
+.pokk{width:76px;height:76px;border-radius:50%;background:#1fae5b;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(255,255,255,.22)}
+.pokc h3{margin:18px 0 6px;font-size:18px;text-align:center}
+.poka{font-size:34px;font-weight:800;margin-bottom:16px}
+.pokc dl{width:100%;max-width:400px;margin:0 0 14px;padding:6px 16px;border-radius:18px;background:rgba(255,255,255,.16);display:grid;grid-template-columns:auto 1fr;gap:10px 14px}
+.pokc dt{opacity:.85;font-size:14px;padding-top:8px}
+.pokc dd{margin:0;text-align:right;font-weight:700;font-size:14px;padding-top:8px;word-break:break-word}
+.pokc dt:last-of-type,.pokc dd:last-of-type{padding-bottom:8px}
+.pokn{max-width:400px;margin:0 0 16px;font-size:12.5px;line-height:1.6;text-align:center;opacity:.9}
+.pokc .pygo{width:100%;max-width:400px;flex:none}
+.pokw{position:absolute;inset:-30%;pointer-events:none;transform:rotate(-24deg);background:repeating-linear-gradient(0deg,transparent 0 70px);}
+.pokw::before{content:"TEST · សាកល្បង · TEST · សាកល្បង · TEST · សាកល្បង · TEST · សាកល្បង · TEST · សាកល្បង · TEST · សាកល្បង";position:absolute;inset:0;font:800 30px/110px Arial,sans-serif;color:rgba(255,255,255,.17);word-break:break-all;letter-spacing:6px;white-space:normal}
+.pybk{display:flex;align-items:center;gap:8px;margin-top:10px;padding:4px 14px 4px 4px;border-radius:999px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);font-size:13px;font-weight:700}
+.pybk[hidden]{display:none}
+.pybl{width:28px;height:28px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;font:800 11px/1 Arial,sans-serif;background:#667}
+.pybl img{width:100%;height:100%;object-fit:cover;background:#fff}
+.pybk{margin-top:12px}.pyav+.pybk+.pynm{margin-top:10px}
+.pybk.lo{padding:0;background:none;border:0;gap:0}
+.pybk.lo .pybl{width:46px;height:46px;box-shadow:0 0 0 2px rgba(255,255,255,.65),0 4px 10px rgba(0,0,0,.25)}
+.pybk.lo span{display:none}
+.pyavw{position:relative;margin-top:26px;width:84px;height:84px}
+.pyavw .pyav{margin-top:0}
+.pyavw .pybk,.pyavw .pybk.lo{position:absolute;right:-10px;bottom:-6px;margin:0;padding:0;background:none;border:0;gap:0}
+.pyavw .pybk.lo .pybl{width:36px;height:36px;box-shadow:0 0 0 3px #fff,0 4px 10px rgba(0,0,0,.35)}
+.pyavw .pybk[hidden]{display:none}
+.pyavw+.pynm{margin-top:16px}
+.pyavw .pybk{display:none!important}
+.pyav{overflow:hidden}
+.pyav img{width:100%;height:100%;object-fit:cover;display:block}
+.pokb{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px;padding:calc(max(6px,env(safe-area-inset-top)) + 2px) 12px 6px;font-size:11.5px;line-height:1.3}
+.pokb b{font-size:12px}
+/* ទំព័រទូទាត់តាម QR: កែទំហំ/កម្ពស់ តាមរូបគំរូ (វាស់ពីរូបថត) */
+#vPay .sch{gap:6px;padding:calc(max(12px,env(safe-area-inset-top)) + 4px) 7px 0}
+#vPay .scb{width:40px;height:40px}
+#vPay .scl{width:34px;height:34px;margin-right:13px}
+#vPay .pyavw{margin-top:18px}
+#vPay .pyavw+.pynm{margin-top:5px}
+#vPay .pynm{font-size:14px}
+#vPay .pyqa{gap:15px;margin-top:20px}
+#vPay .pyq{width:60px;height:60px;font-size:8px}
+#vPay .pyq svg{width:30px;height:30px}
+#vPay .pyt{padding-bottom:4px}
+#vPay .pyb{padding-top:5px}
+#vPay .pyr2{padding:6px 18px 0}
+#vPay .pyk{padding-bottom:max(22px,env(safe-area-inset-bottom))}
+#vPay .pygo{height:45px}
+/* ផ្ទាំងជ្រើសរើសរូបិយប័ណ្ណ (QR មិនកំណត់ទឹកប្រាក់ / ចុចប្រអប់ចំនួន) */
+.pycs{width:min(100%,440px);box-sizing:border-box;border-radius:26px 26px 0 0;background:#f2f2f2;padding:8px 24px max(22px,env(safe-area-inset-bottom));color:#1b2a4a}
+.pycg{display:block;width:36px;height:5px;border-radius:3px;background:#c9c9cc;margin:0 auto 14px}
+.pycs h4{margin:0 0 18px;text-align:center;font:700 20px/1.4 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:#1b2a4a}
+.pyco{display:flex;align-items:center;gap:12px;width:100%;height:50px;margin:0 0 20px;padding:0 20px;border:0;border-radius:25px;background:#fff;color:#1b2a4a;cursor:pointer;font-family:inherit;text-align:left;-webkit-tap-highlight-color:transparent}
+.pyco:last-child{margin-bottom:0}
+.pyco:active{background:#e8eef0}
+.pyci{flex:none;width:22px;height:22px;box-sizing:border-box;border:1.6px solid #1b2a4a;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 13px/1 "Noto Sans Khmer",Arial,sans-serif}
+.pycd{flex:none;width:1px;height:18px;background:#b9bcc4}
+.pyco b{font:700 18px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f)}
+/* ទំព័រដើម: កែទំហំតាមរូបគំរូ (វាស់ពីរូបថត 720px = 360 css px) */
+#vForm{padding-left:12px;padding-right:12px;padding-top:calc(max(18px,env(safe-area-inset-top)) + 93px);padding-bottom:calc(max(24px,env(safe-area-inset-bottom)) + 16px)}
+#vForm>.sh{padding-left:15px;padding-right:15px;padding-top:calc(max(18px,env(safe-area-inset-top)) + 41px)}
+@media (min-width:480px){#vForm>.sh{padding-left:calc(50% - 220px);padding-right:calc(50% - 220px)}}
+#vForm .blogo{width:35px;height:35px}
+#vForm .tools{gap:10px}
+#vForm .qbtn{width:29px;height:29px;border-radius:8px}#vForm .qbtn img{width:20px;height:20px}
+#vForm .mb{margin:14px 0 24px;padding-left:3px;gap:12px}
+#vForm .mb .av{width:40px;height:40px}
+#vForm .mb .gt small{font-size:12px}
+.wb{margin:0 0 12px;padding:15px 18px}
+.wr{width:86px;height:86px}
+.eye{width:26px;height:26px}.eye svg{width:18px;height:18px}
+.wh{margin-bottom:4px}
+.wn{height:31px}.wn.hid b{height:26px}
+.hx2 span{font-size:14px}
+.hx3{height:90px;gap:8px}.hx3 span.sm{font-size:11px}
+.hq{padding:12px 8px 22px}
+.hy{gap:10px}.hy i{max-width:52px;border-radius:14px}.hy span{font-size:12.5px}
+.bnav{gap:8px}.bbot{width:58px;height:58px}
+.bpill{padding:5px}.bi{padding:4px 0 3px;font-size:10.5px;gap:1px}.bi svg{width:24px;height:24px}
+#avH,#avS,.mb .av{background:#cfd2da url(data:image/jpeg;base64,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) center/cover no-repeat!important;color:transparent!important;font-size:0!important;overflow:hidden}
+
+/* ===== ម៉ឺនុយ (Menu tab) ===== */
+#vMenu{position:fixed;inset:0;z-index:35;overflow-y:auto;overscroll-behavior:contain;color:#fff;font-family:Roboto,"Noto Sans Khmer",system-ui,sans-serif;font-weight:400;padding:0 0 calc(max(24px,env(safe-area-inset-bottom)) + 100px);isolation:isolate;
+ background:radial-gradient(90% 40% at 100% 28%,rgba(255,255,255,.07),transparent 60%),radial-gradient(110% 45% at 0% 62%,rgba(255,255,255,.06),transparent 60%),linear-gradient(170deg,#0a98ae 0%,#0f8aa2 22%,#127f9b 48%,#0e7290 74%,#0b6584 100%)}
+#vMenu[hidden]{display:none}
+.mnh{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:calc(max(10px,env(safe-area-inset-top)) + 14px) 12px 12px;background:linear-gradient(to bottom,#0a98ae 85%,rgba(47,143,144,0))}
+.mnh h2{margin:0;font-family:"Noto Sans Khmer",sans-serif;font-size:22px;font-weight:700;line-height:1.3}.mnh img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:#10304f}
+.mnw{max-width:440px;margin:0 auto;padding:calc(max(10px,env(safe-area-inset-top)) + 70px) 14px 0}
+.mnp{display:flex;align-items:center;gap:12px;margin:10px 0 12px 0}
+.mnp img,.mnp .mna{width:68px;height:68px;border-radius:50%;object-fit:cover;flex:none;background:#fff;color:#14879f;font:800 30px/68px sans-serif;text-align:center}
+.mnp b{display:block;font-size:19px;font-weight:400;letter-spacing:.03em;line-height:1.3}.mnp span{display:block;font-size:15px;font-weight:400;letter-spacing:.08em;margin-top:5px}
+.mnb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.mnb button,.mnu{color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mnb button{display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:9px 4px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-family:"Noto Sans Khmer",Roboto,sans-serif;font-weight:400;font-size:13px;line-height:1.3}
+.mnb svg{width:20px;height:20px;flex:none}
+.mnb button:active,.mni:active{background:rgba(255,255,255,.28)}
+.mnc{border-radius:22px;background:rgba(255,255,255,.08);padding:10px 0 10px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);margin-left:-14px;margin-right:-14px}
+.mnup{display:flex;align-items:center;gap:10px;margin:0 14px 10px;padding:10px 12px;border-radius:18px;background:linear-gradient(100deg,#b47cf5,#4f8bff 60%,#5a6cff)}
+.mnup img{width:40px;height:40px;border-radius:10px;background:#10304f;object-fit:contain;flex:none}.mnup div{flex:1;min-width:0;font-family:"Noto Sans Khmer",Roboto,sans-serif;font-size:13px;line-height:1.4}.mnup b{display:block;font-size:13px;font-weight:700}
+.mnup button{border:1px solid #fff;background:none;color:#fff;border-radius:999px;padding:8px 12px;font-family:"Noto Sans Khmer",Roboto,sans-serif;font-weight:400;font-size:13px;cursor:pointer;white-space:nowrap}
+.mnl{margin:0 14px;border-radius:20px;background:rgba(255,255,255,.1)}
+.mni{color:#fff;font-family:inherit;font-size:inherit;display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;padding:0 14px 0 12px;text-align:left;border-radius:20px}
+.mni i{flex:none;width:35px;height:35px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;margin:0}
+.mni i svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mni span{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:59px;font-family:"Noto Sans Khmer",sans-serif;font-size:15px;font-weight:400;line-height:1.45;border-bottom:1px solid rgba(255,255,255,.3)}
+.mni:last-child span{border-bottom:0}.mni em{flex:none;width:8px;height:8px;border-top:1.5px solid rgba(255,255,255,.8);border-right:1.5px solid rgba(255,255,255,.8);transform:rotate(45deg);margin-right:4px}
+.mni .flag{width:30px;height:30px;border-radius:50%;border:1.5px solid #5aa9ff;object-fit:cover;flex:none}
+.mnv{text-align:center;margin:18px 8px 0;font-weight:500;font-family:"Noto Sans Khmer",sans-serif;font-size:14px;line-height:1.9;font-weight:400}
+html:has(#vMenu:not([hidden])){background:#0b6584}
+.mnv2{margin-top:22px}
+.mnbd{display:flex;justify-content:center;gap:10px;margin:16px 0 8px}
+.mnbd .bd{height:31px;min-width:50px;border-radius:3px;background:#fff;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 6px;box-sizing:border-box}
+.mnbd .dk{background:#2b2b2e;border:1px solid #e08a2b;min-width:50px}
+.mnbd .dk b{font:700 6px/1.15 Roboto,sans-serif;color:#fff;letter-spacing:.04em}
+.mnbd img{height:18px;width:auto;max-width:44px;display:block}.mnbd img.bk{height:20px;width:20px}
+.mnbd .bkt{font:700 8px/1 Roboto,sans-serif;color:#c01818}
+
+/* ===== លេខសម្ងាត់ (PIN) មុនស្កេន QR · វាស់ពីរូបថត: canvas 360 × កម្ពស់អេក្រង់ ===== */
+#vPin{position:fixed;inset:0;z-index:130;color:#fff;font-family:var(--f);overflow:hidden;isolation:isolate;
+ background:
+  radial-gradient(70% 16% at 50% 21%,rgba(140,195,215,.30),transparent 72%),
+  radial-gradient(60% 12% at 50% 31%,rgba(120,175,195,.16),transparent 72%),
+  linear-gradient(180deg,#04425f 0%,#033650 40%,#04334c 53%,#4b7186 61%,#4f7589 72%,#486b81 86%,#444459 93%,#0e121a 100%)}
+#vPin[hidden]{display:none}
+#vPin .cv{position:absolute;left:0;top:0;width:100%!important;height:100%!important;transform:none!important;display:flex;flex-direction:column;align-items:center}
+#vPin .cv>*{position:static}
+#vPin .pb{align-self:flex-start;margin:calc(env(safe-area-inset-top,0px) + 14px) 0 0 16px;padding:8px 6px;border:0;background:none;color:#fff;font-size:18px;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#vPin .pl{flex:none;margin-top:clamp(30px,7vh,76px);width:86px;height:86px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:radial-gradient(circle at 50% 75%,rgba(190,220,232,.50),rgba(110,150,170,.16) 70%);box-shadow:0 0 40px rgba(130,190,210,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+#vPin .pl svg{width:22px;height:24px}
+#vPin .pl b{font:700 13px/1 var(--f);letter-spacing:3px;color:#cdbb9a;margin-left:3px}
+#vPin .pm{margin:22px 16px 0;text-align:center;font-size:19px;font-weight:700;line-height:1.35}
+#vPin .pd{margin-top:clamp(44px,9vh,100px);display:flex;gap:18px}
+#vPin .pd i{width:25px;height:25px;border-radius:50%;border:2px solid #fff;box-sizing:border-box;transition:background .08s}
+#vPin .pd i.on{background:#fff}
+#vPin .pd.sk{animation:pinsk2 .35s}
+@keyframes pinsk2{0%,100%{transform:translateX(0)}20%{transform:translateX(-10px)}40%{transform:translateX(10px)}60%{transform:translateX(-8px)}80%{transform:translateX(8px)}}
+#vPin .pk{flex:1;min-height:0;width:100%;max-width:440px;margin-top:22px;padding:0 10px max(12px,env(safe-area-inset-bottom));box-sizing:border-box;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr)}
+#vPin .pk button{border:0;background:none;color:#fff;font:700 31px/1 var(--f);display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:16px}
+#vPin .pk button:active{background:rgba(255,255,255,.14)}
+#vPin .pes{position:absolute;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:center;padding:0 18px 18px;box-sizing:border-box;animation:pesup .22s ease-out}
+@keyframes pesup{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+#vPin .pec{width:100%;max-width:420px;background:#fff;border-radius:18px;padding:20px 20px 16px;box-shadow:0 14px 34px rgba(0,0,0,.4);box-sizing:border-box}
+#vPin .pec p{margin:0 0 14px;color:#2b3947;font:700 19px/1.4 var(--f)}
+#vPin .pef{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#vPin .pec code{color:#8d98a3;font:12px/1.4 "Nunito Sans",Arial,sans-serif;letter-spacing:.2px}
+#vPin .pec button{flex:none;border:0;background:none;color:#1266c4;font:700 18px inherit;font-family:var(--f);cursor:pointer;padding:4px 0}
+#vPin .pf{display:none}
+
+/* ក្បាលទំព័រ ដូចរូបគំរូ ACLEDA: ឈ្មោះខ្មែរធំ + អក្សរអង់គ្លេសតូចនៅក្រោម */
+.bt{display:flex;flex-direction:column;align-items:flex-start;min-width:0;line-height:1}
+#vForm .sh .ctitle{font:800 27px/1.25 "Kantumruy Pro","Noto Sans Khmer",var(--f);letter-spacing:0}
+.be{display:block;margin:1px 0 0 1px;font:700 9.5px/1 var(--f);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.9);white-space:nowrap}
+
+/* ===== UI ថ្មី (v82): កាតងងឹត · ក្រឡាមុខងារផ្ទៃក្រោយខ្មៅ · ប៊ូតុងផ្លូវកាត់ · ផ្នែកដំណឹង — ឌីសាញដើមរបស់យើង ===== */
+html,body{background-color:#0a5a78}
+#vForm .wb{display:block;position:relative;margin:0 0 14px;padding:18px 18px 16px;border-radius:22px;border:0;background:linear-gradient(145deg,#0a0d12 0%,#12171e 60%,#1b222b 100%);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 14px 28px -14px rgba(0,0,0,.65);overflow:hidden}
+#vForm .wb::after{content:"";position:absolute;right:-30px;top:-30px;width:150px;height:150px;border-radius:34px;transform:rotate(24deg);background:rgba(255,255,255,.045);pointer-events:none}
+#vForm .wr{position:absolute;left:18px;bottom:16px;width:auto;height:auto;border:0;border-radius:0;flex-direction:row;gap:8px;background:none}
+#vForm .wr svg{width:22px;height:22px;fill:#4cc3ff}
+#vForm .wr small{font:600 14px/1.2 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:#c9d3df}
+#vForm .wt{text-align:left;position:relative;z-index:1}
+#vForm .wh{justify-content:space-between;flex-direction:row-reverse;margin-bottom:8px}
+#vForm .wh span{font-size:14px;color:#9fb0c3;font-weight:500}
+#vForm .eye{width:36px;height:36px;border-radius:12px;background:#2a323d}
+#vForm .wn{justify-content:flex-start;height:auto;margin:2px 0}
+#vForm .wn b{font:700 28px/1.2 var(--f);color:#fff}
+#vForm .wn i{width:auto;min-width:0;font-size:20px;color:#fff}
+#vForm .wn #wbUs{font-size:22px;font-weight:700;width:auto}
+#vForm .wn #wbKs{font-size:22px;width:auto}
+#vForm .wb{padding-bottom:52px}
+#vForm .hx,#vForm .hq{border:0;background:#000;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 10px 20px -12px rgba(0,0,0,.6);color:#fff}
+#vForm .hx{border-radius:24px;background:#000;box-shadow:none}
+#vForm .hx2,#vForm .hx3{flex-direction:column;justify-content:center;align-items:center;gap:8px;height:104px;padding:8px 4px}
+#vForm .hx:active{background:#14181f;transform:scale(.97)}
+#vForm .hx svg{width:52px;height:52px;flex:none}
+#vForm .hx3 span,#vForm .hx2 span{font-weight:700;color:#fff;text-align:center;font-size:15px}
+#vForm .hx3 span.sm{font-size:12.5px}
+#vForm,#vExp,.bnav{zoom:.9}
+#vForm .hl{height:1px;background:rgba(255,255,255,.38);margin:4px 0 14px}
+#vForm .hr{display:flex;gap:12px;overflow-x:auto;margin:0 0 12px;padding:0 0 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#vForm .hr::-webkit-scrollbar{display:none}
+#vForm .hp{flex:0 0 auto;display:flex;align-items:center;gap:14px;height:46px;padding:0 22px 0 18px;border:0;border-radius:999px;background:#000;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;font:700 15px/1.2 "Kantumruy Pro","Noto Sans Khmer",var(--f);white-space:nowrap;box-shadow:0 10px 20px -12px rgba(0,0,0,.6);transition:transform .12s}
+#vForm .hp:active{background:#14181f;transform:scale(.97)}
+#vForm .hp svg{flex:none}
+#vForm .hq{border-radius:22px;gap:6px;padding:16px 8px 14px}
+#vForm .hy i{border:0;background:#161d27;border-radius:16px;box-shadow:none}
+#vForm .hy i svg{stroke:#4cc3ff}
+.nt{margin:6px 2px 10px;font:700 19px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:#fff}
+.pm{margin:0 0 20px;border-radius:20px;overflow:hidden;background:linear-gradient(120deg,#0d3b66 0%,#1a7f8f 55%,#25b07a 100%);box-shadow:0 14px 26px -14px rgba(0,30,40,.7)}
+.pmc{padding:22px 20px;color:#fff}.pmc b{display:block;font:800 19px/1.35 "Kantumruy Pro","Noto Sans Khmer",var(--f)}.pmc span{display:block;margin-top:6px;font:500 13.5px/1.4 "Kantumruy Pro","Noto Sans Khmer",var(--f);opacity:.92}
+
+/* ===== ក្បាលទំព័រ (v83): ជួរប៊ូតុងខាងលើនៅខាងស្តាំ + រូប/សួស្តី/ឈ្មោះ ខាងក្រោម ===== */
+#vForm .sh .brand{display:none}
+#vForm>.sh{justify-content:flex-end;padding-bottom:6px}
+#vForm .tools{gap:14px}
+.tb{display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}.tb:active{transform:scale(.92)}
+#vForm .bell{width:36px;height:36px}
+#vForm .qbtn{width:38px;height:38px;border-radius:12px;background:#e5524f;box-shadow:none}
+#vForm .qbtn img{width:24px;height:24px;filter:brightness(0) invert(1)}
+#vForm{padding-top:calc(max(18px,env(safe-area-inset-top)) + 84px)}
+#vForm .mb{margin:6px 0 18px;gap:14px}
+#vForm .mb .av{width:62px;height:62px;box-shadow:0 0 0 3px #1b2a3a}
+#vForm .mb .gt{gap:0}
+#vForm .mb .gt .gr{font:500 19px/1.35 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:rgba(255,255,255,.88);display:block}
+#vForm .mb .gt b{font:800 30px/1.2 var(--f);letter-spacing:0}
+
+/* v84: ឈ្មោះតែមួយ (គ្មាន សួស្តី) · ទំហំរូប/អក្សរតាមរូបគំរូ */
+#vForm .mb{align-items:center;gap:12px}
+#vForm .mb .av{width:48px;height:48px;box-shadow:0 0 0 2px #1b2a3a}
+#vForm .mb .gt b{font:700 26px/1.2 var(--f);letter-spacing:.01em}
+
+/* v85: ពាក្យសួស្តីនៅលើឈ្មោះ */
+#vForm .mb .gt{gap:0}
+#vForm .mb .gt .gr{display:block;font:400 18px/1.4 "Kantumruy Pro","Noto Sans Khmer",var(--f);color:rgba(255,255,255,.85);letter-spacing:0}
+
+/* v86: កាតសមតុល្យ — មាន $ តែមួយ + ទទួលលុយ / ផ្ញើលុយ */
+#vForm .wb{padding:18px 18px 14px}
+#vForm .wr,#vForm .wh span,#vForm .wt>.wn:nth-of-type(2){display:none!important}
+#vForm .wt{display:flex;align-items:center;justify-content:flex-start;gap:12px;text-align:left}
+#vForm .wh{display:contents}
+#vForm .eye{order:2;width:36px;height:36px;border-radius:11px;background:#2f3a45;flex:none}
+#vForm .wt>.wn:nth-of-type(3){order:1;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:0;height:auto;margin:0}
+#vForm .wt>.wn:nth-of-type(3) i{order:-1;font:700 34px/1.2 var(--f);width:auto;min-width:0;opacity:1;color:#fff}
+#vForm .wt>.wn:nth-of-type(3) b{font:700 34px/1.2 var(--f);color:#fff}
+#vForm .wt .wn.hid b{width:110px;height:32px;margin:0 0 0 8px}
+#vForm .wtag{display:flex;align-items:center;gap:8px;margin:10px 0 18px}
+#vForm .wtg{background:#3fa9e0;color:#fff;border-radius:7px;padding:2px 9px;font:600 15px/1.45 "Kantumruy Pro","Noto Sans Khmer",var(--f)}
+#vForm .wown{color:#8b97a4;font:500 18px/1.3 var(--f);letter-spacing:.04em;text-transform:uppercase}
+#vForm .wact{display:flex;align-items:center;gap:26px}
+#vForm .wa{display:flex;align-items:center;gap:9px;padding:0;border:0;background:none;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent;font:700 17px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f)}
+#vForm .wa:active{opacity:.7}
+#vForm .wa i{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;flex:none}
+#vForm .wa-in i{background:#17b28a}#vForm .wa-out i{background:#ef6b6b}
+
+#vForm .wn #wbUs{font-size:34px;font-weight:700;line-height:1.2;margin-right:2px}
+
+/* v89: ជួរប៊ូតុងអូសបាន + វិភាគ កាត់ជ្រុងស្តាំបន្តិច ដោយរលាយបាត់ */
+#vForm .wact{gap:24px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;margin-right:-18px;padding-right:18px;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 34px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 34px),transparent 100%)}
+#vForm .wact::-webkit-scrollbar{display:none}
+#vForm .wa{flex:none;white-space:nowrap}
+#vForm .wsep{flex:none;width:1px;height:26px;background:rgba(255,255,255,.28);margin:0 -2px}
+#vForm .wa-an i{background:#13b5d6}
+
+/* v90: ក្បាលលើខិតជិតរបារខាងលើ (កែលេខ 11px បើចង់ឡើង/ចុះ) */
+#vForm>.sh{padding-top:calc(max(18px,env(safe-area-inset-top)) + 11px)}
+#vForm{padding-top:calc(max(18px,env(safe-area-inset-top)) + 54px)}
+</style>
+</head>
+<body class="sheet">
+<style>
+#splash{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 0% 0%,#1d5068 0%,#123a4e 38%,#0b2433 68%,#071a26 100%);animation:splOut .45s ease 1.4s forwards}
+#splash .sc{display:flex;align-items:center;gap:12px;opacity:0;transform:translateY(6px);animation:splIn .6s ease .1s forwards}
+#splash .sc img{width:46px;height:46px;border-radius:12px}
+#splash .sc b{font-size:34px;font-weight:800;letter-spacing:.5px;color:#fff;font-family:'Nunito Sans',sans-serif}
+#splash .sc span{font-size:34px;font-weight:300;color:#fff;font-family:'Nunito Sans',sans-serif;margin-left:-6px}
+#splash .sf{position:absolute;left:0;right:0;bottom:calc(28px + env(safe-area-inset-bottom,0px));text-align:center;color:rgba(255,255,255,.85);font-size:13px;letter-spacing:1.5px;font-weight:700;opacity:0;animation:splIn .6s ease .3s forwards}
+@keyframes splIn{to{opacity:1;transform:none}}
+@keyframes splOut{to{opacity:0;visibility:hidden}}
+
+/* ===== scroll: profile avatar runs up into the header ===== */
+#vForm .brand{position:relative}
+#vForm .brand .bt,#vForm .brand .blogo{opacity:calc(1 - var(--p,0));transform:translateY(calc(var(--p,0)*-8px));will-change:opacity,transform}
+#vForm .mini{position:absolute;left:0;top:50%;width:46px;height:46px;border-radius:50%;box-sizing:border-box;border:2.5px solid rgba(8,24,36,.85);background:#cfd2da center/cover no-repeat;box-shadow:0 6px 14px -6px rgba(0,30,50,.7);opacity:var(--p,0);transform:translateY(-50%) translateY(calc((1 - var(--p,0))*26px)) scale(calc(.6 + var(--p,0)*.4));pointer-events:none;will-change:opacity,transform}
+#vForm.sc .mini{pointer-events:auto}
+
+/* ===== sheet + handle + promo carousel ===== */
+#vForm .hsheet{margin:0 -4px 20px;padding:0 14px 26px;border-radius:0 0 34px 34px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,35,55,.30));box-shadow:0 18px 30px -22px rgba(0,30,50,.7);position:relative}
+#vForm .hsheet .hl{margin:0 -14px 14px}
+#vForm .hsheet .hr{margin:0;padding:0 0 4px}
+#vForm .hh{position:absolute;left:50%;bottom:10px;width:68px;height:6px;border-radius:99px;background:rgba(255,255,255,.88);transform:translateX(-50%)}
+#vForm .nt{margin:6px 2px 14px}
+#vForm .pm{position:relative;margin:0 0 22px;border-radius:24px;overflow:hidden;background:#0d3b66;box-shadow:0 16px 28px -16px rgba(0,30,40,.75)}
+#vForm .pmt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+#vForm .pmt::-webkit-scrollbar{display:none}
+#vForm .pms{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:3.4/1;position:relative;display:block;color:#fff;text-decoration:none;overflow:hidden}
+#vForm .pms img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#vForm .pms .pmc{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 22px}
+#vForm .pms .pmc b{font:800 19px/1.3 "Kantumruy Pro","Noto Sans Khmer",var(--f)}
+#vForm .pms .pmc span{margin-top:6px;font:500 13px/1.4 "Kantumruy Pro","Noto Sans Khmer",var(--f);opacity:.92}
+#vForm .pmd{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:7px;padding:6px 10px;border-radius:99px;background:rgba(0,0,0,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#vForm .pmd i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);transition:width .25s,background .25s}
+#vForm .pmd i.on{width:18px;border-radius:99px;background:#fff}
+</style>
+<div id="splash" aria-hidden="true"><div class="sc"><img src="/logo.png?v=2" alt=""><b>KHQR</b><span>Pay</span></div><div class="sf">POWERED BY BAKONG KHQR</div></div>
+<script>setTimeout(function(){var s=document.getElementById('splash');if(s&&s.parentNode)s.parentNode.removeChild(s);},2000);</script>
+<main>
+  <section class="card" id="vForm">
+    <div class="sh"><div class="brand"><div class="mini" id="avM" aria-hidden="true"></div><div class="bt"><h2 class="ctitle" id="shT">__SITE_TITLE_KM__</h2><small class="be">__SITE_TITLE__</small></div><img class="blogo" src="/logo.png?v=2" alt="" aria-hidden="true"></div><div class="tools"><button type="button" class="inst" id="inst" hidden>ដំឡើង App</button><button type="button" class="tb tsoon" aria-label="សារ"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 1-3.9 16l-4.1 1 1.1-3.9A8.5 8.5 0 0 1 12 3.5z"/><path d="M8.2 12h.01M12 12h.01M15.8 12h.01" stroke-width="2.6"/></svg></button><button type="button" class="bell" id="bell" aria-label="សារជូនដំណឹង" title="សារជូនដំណឹង"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.600 2H4.400z"/><path d="M10 21.500a2.200 2.200 0 0 0 4 0"/></svg><i class="bdot" id="bdot"></i></button><button type="button" class="tb tsoon" aria-label="កាត"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5V6.8A1.8 1.8 0 0 1 5.8 5h12.4A1.8 1.8 0 0 1 20 6.8v1.7"/><rect x="3" y="8.5" width="18" height="11" rx="2.5"/><path d="M3 14h5.2l1.1 1.8h5.4l1.1-1.8H21"/></svg></button><button type="button" class="qbtn" id="qbtn" aria-label="បង្កើត QR ថេរ" title="បង្កើត QR ថេរ"><img src="/qbtn-icon.png" width="34" height="34" alt="" aria-hidden="true"></button></div></div>
+    <p class="ioshint" id="iosHint" hidden>ចុចប៊ូតុង Share នៅ Safari ហើយជ្រើស <b>Add to Home Screen</b></p>
+    <div class="mb"><div class="av big" id="avS" aria-hidden="true">K</div><div class="gt"><small class="gr">សាយ័ណ្ហសួស្ដី!</small><b id="shopName">Panha</b></div></div>
+    <div class="wb" id="wb">
+      <div class="wr"><svg viewBox="0 0 24 24" width="46" height="46" fill="#fff" aria-hidden="true"><path d="M3.5 7.2A2.7 2.7 0 0 1 6.2 4.5h10.3l.5 2H6.2a.7.7 0 0 0 0 1.4H18a2.5 2.5 0 0 1 2.5 2.5v7.4a2.7 2.7 0 0 1-2.7 2.7H6.2a2.7 2.7 0 0 1-2.7-2.7V7.2zm11.9 6.2a1.3 1.3 0 1 0 0 2.6h4.4v-2.6h-4.4z"/></svg><small>គណនី</small></div>
+      <div class="wt">
+        <div class="wh"><span>សមតុល្យសរុប</span><button type="button" class="eye" id="eye" aria-label="បង្ហាញ ឬលាក់ទឹកប្រាក់"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path id="eyeSl" d="M4 4l16 16" style="display:none"/></svg></button></div>
+        <div class="wn"><b id="wbKhr">0</b><i id="wbKs">៛</i></div>
+        <div class="wn"><b id="wbUsd">0</b><i id="wbUs">$</i></div>
+      </div>
+      <div class="wtag"><span class="wtg">គណនីគោល</span><span class="wown">KOB PANHA</span></div>
+      <div class="wact"><button type="button" class="wa wa-in" id="wIn"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7L7 17M7 9v8h8"/></svg></i><span>ទទួលលុយ</span></button><button type="button" class="wa wa-out tsoon" id="wOut"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i><span>ផ្ញើលុយ</span></button><i class="wsep" aria-hidden="true"></i><button type="button" class="wa wa-an tsoon" id="wAn"><i><svg viewBox="0 0 24 24" width="15" height="15" fill="#fff" aria-hidden="true"><rect x="5" y="12" width="3.4" height="7" rx="1"/><rect x="10.3" y="6" width="3.4" height="13" rx="1"/><rect x="15.6" y="9.5" width="3.4" height="9.5" rx="1"/></svg></i><span>វិភាគ</span></button></div>
+    </div>
+    <div class="hg hg3"><button type="button" class="hx hx3" data-t="dep"><svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><path d="M12 15L31 7.500a3 3 0 0 1 4 2.800V15z" fill="#22d3ee"/><rect x="7" y="14" width="34" height="25" rx="5.500" fill="#0b5f86"/><circle cx="33.500" cy="26" r="2.400" fill="#fff"/></svg><span>គណនី</span></button><button type="button" class="hx hx3" data-t="card"><svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><rect x="14" y="6" width="28" height="19" rx="3.500" fill="#22d3ee" transform="rotate(-10 28 16)"/><rect x="5" y="15" width="31" height="23" rx="4.500" fill="#0b5f86"/><rect x="5" y="20" width="31" height="5.500" fill="#22d3ee" opacity=".9"/><rect x="21" y="31" width="9" height="2.600" rx="1.300" fill="#fff"/></svg><span>កាត</span></button><button type="button" class="hx hx3" data-t="pay"><svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><circle cx="31" cy="17" r="13" fill="#22d3ee"/><circle cx="22" cy="26" r="16" fill="#0b5f86"/><text x="22" y="34" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="Arial,sans-serif">$</text></svg><span>ទូទាត់</span></button></div>
+    <div class="hg hg3"><button type="button" class="hx hx3" data-t="loan"><svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><path d="M16 10l3.500 4.500L24 8l4.500 6.500L32 10v8H16z" fill="#22d3ee"/><path d="M17 18h14c6.500 4 10 10 10 16.500A6.500 6.500 0 0 1 34.500 41h-21A6.500 6.500 0 0 1 7 34.500C7 28 10.500 22 17 18z" fill="#0b5f86"/><text x="24" y="36" text-anchor="middle" font-size="17" font-weight="800" fill="#fff" font-family="Arial,sans-serif">%</text></svg><span>កម្ចី</span></button><button type="button" class="hx hx3" data-t="qr"><svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><circle cx="31" cy="17" r="13" fill="#22d3ee"/><circle cx="22" cy="26" r="16" fill="#0b5f86"/><path d="M15 22v-3.500a1.500 1.500 0 0 1 1.500-1.500H20M24 17h3.500a1.500 1.500 0 0 1 1.500 1.500V22M29 30v3.500a1.500 1.500 0 0 1-1.500 1.500H24M20 35h-3.500a1.500 1.500 0 0 1-1.500-1.500V30M17.500 26h9" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.200"/></svg><span>ABA ស្គែន</span></button><button type="button" class="hx hx3" data-t="tr"><svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><circle cx="31" cy="17" r="13" fill="#22d3ee"/><circle cx="22" cy="26" r="16" fill="#0b5f86"/><path d="M13 22h17M26 17.500l4.500 4.500-4.500 4.500M31 31H14M18 26.500L13.500 31l4.500 4.500" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.600"/></svg><span>ផ្ទេរប្រាក់</span></button></div>
+    <div class="hsheet"><div class="hl" aria-hidden="true"></div>
+    <div class="hr"><button type="button" class="hp tsoon" data-t="gov"><svg viewBox="0 0 48 48" width="32" height="32" fill="none" aria-hidden="true"><path d="M13 4h2v8h-2z" fill="#22d3ee"/><path d="M15 4h8l-3 3 3 3h-8z" fill="#22d3ee"/><path d="M6 20L24 11l18 9v3H6z" fill="#0b5f86"/><rect x="9" y="25" width="5" height="11" fill="#0b5f86"/><rect x="21.500" y="25" width="5" height="11" fill="#0b5f86"/><rect x="34" y="25" width="5" height="11" fill="#0b5f86"/><rect x="5" y="38" width="38" height="5" rx="1.500" fill="#0b5f86"/></svg><span>សេវាស្ថាប័នរដ្ឋាភិបាល</span></button><button type="button" class="hp tsoon" data-t="ana"><svg viewBox="0 0 48 48" width="32" height="32" fill="none" aria-hidden="true"><rect x="6" y="26" width="8" height="16" rx="2" fill="#0b5f86"/><rect x="17" y="19" width="8" height="23" rx="2" fill="#0b5f86"/><rect x="28" y="10" width="8" height="32" rx="2" fill="#22d3ee"/><rect x="39" y="3" width="6" height="39" rx="2" fill="#22d3ee"/></svg><span>មុខងារវិភាគ</span></button></div>
+    <div class="hh" aria-hidden="true"></div></div>
+    <div class="hxt" id="hxt" role="status" hidden>មុខងារនេះនឹងមកដល់ឆាប់ៗ</div>
+    <style>
+.wn.hid i,#vForm .wn.hid i{display:none}
+#vForm .wt .wn.hid b{margin-left:0}
+.fqw{margin:0 0 24px;padding:14px 16px;border-radius:24px;background:rgba(0,30,45,.28);border:1px solid rgba(255,255,255,.06);overflow:hidden}
+.fqc{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fqc::-webkit-scrollbar{display:none}
+.fqk{flex:none;width:86px;height:92px;box-sizing:border-box;padding:10px 8px;border:0;border-radius:18px;background:#000;color:#fff;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;cursor:pointer;font-family:"Nunito Sans",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+.fqk img{width:30px;height:30px;border-radius:50%;display:block}
+.fqk span{font-size:13px;font-weight:600;line-height:1.15;word-break:break-all;max-width:100%}
+.fqk:active{transform:scale(.97)}
+</style>
+<h3 class="nt">ដំណឹង &amp; ប្រូម៉ូសិន</h3>
+    <div class="pm" id="pm"><div class="pmt" id="pmt"></div><div class="pmd" id="pmd"></div></div>
+    <h3 class="nt">ការទូទាត់ញឹកញាប់</h3>
+    <div class="fqw" id="fqw"><div class="fqc" id="fqc" role="list"></div></div>
+    <div class="panel">
+    <div class="seg" id="mode" hidden><button type="button" data-m="dyn" class="on">QR ធម្មតា</button><button type="button" data-m="st">QR ថេរ (មិនផុតកំណត់)</button></div>
+    <div class="seg" id="seg"><button type="button" data-c="USD" class="on">USD ($)</button><button type="button" data-c="KHR">រៀល (៛)</button></div>
+    <div id="amtBox"><label for="amount">ទឹកប្រាក់</label>
+    <div class="amt"><span id="sym">$</span><input id="amount" inputmode="decimal" autocomplete="off" placeholder="0.00"></div>
+    <div class="chips" id="chips"></div><div class="kp" id="kp" hidden><button type="button" data-k="1">1</button><button type="button" data-k="2">2</button><button type="button" data-k="3">3</button><button type="button" data-k="4">4</button><button type="button" data-k="5">5</button><button type="button" data-k="6">6</button><button type="button" data-k="7">7</button><button type="button" data-k="8">8</button><button type="button" data-k="9">9</button><button type="button" data-k="." id="kdot">.</button><button type="button" data-k="0">0</button><button type="button" data-k="b" aria-label="delete">⌫</button></div></div>
+    <button class="go" id="go" type="button">បង្កើត QR</button>
+    <div class="err" id="err" role="alert"></div>
+    </div>
+  </section>
+
+  <section id="vQr" hidden>
+   <header class="qh">
+    <button class="qback" id="qx" type="button" aria-label="ត្រឡប់ក្រោយ"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 class="qt">KHQR របស់ខ្ញុំ <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.01"/></svg></h2>
+    <img class="qav" id="avQ" src="/logo.png?v=2" alt="" aria-hidden="true">
+   </header>
+   <div class="stsw" id="stSw" hidden><button type="button" data-c="USD">$ USD</button><button type="button" data-c="KHR">៛ រៀល</button></div>
+   <div class="kwrap">
+    <div class="kcard" id="kcard">
+      <div class="kh"><span class="klogo" id="klogoTxt">KHQR</span><img id="klogoImg" alt="KHQR"><span id="expRow"><b id="timer">--:--</b></span></div>
+      <div class="ki">
+        <div class="kn" id="kname"></div>
+        <div class="ka"><b id="kamt"></b><span id="kcur"></span></div>
+      </div>
+      <div class="kq"><img id="qrImg" alt="KHQR"><div class="ks" id="ksym"><img src="/bakong.svg" alt="Bakong"></div></div>
+    </div>
+    <p class="qnote" id="qnote" hidden></p>
+    <p class="qwarn" id="dly" hidden>ការពិនិត្យការបង់ប្រាក់ស្វ័យប្រវត្តិត្រូវផ្អាកបណ្តោះអាសន្ន (Bakong កំណត់ចំនួនសំណើ)។ សូមទាក់ទងអ្នកលក់ ប្រសិនបើបានបង់ហើយ។</p>
+    <div class="qacts">
+      <div class="qa"><button class="gbtn" id="dl" type="button" aria-label="រក្សាទុក"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10m0 0l-3.6-3.6M12 14l3.6-3.6M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></button><span>រក្សាទុក</span></div>
+      <div class="qa"><button class="gbtn" id="qset" type="button" aria-label="កំណត់ចំនួនទឹកប្រាក់"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.2V4.5h7.7l9.3 9.3-7.7 7.7-9.3-9.3z"/><circle cx="8" cy="9" r="1.2"/></svg></button><span>កំណត់ចំនួនទឹកប្រាក់</span></div>
+      <div class="qa"><button class="gbtn" id="qshare" type="button" aria-label="ចែករំលែក"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m0 0L8.2 7.8M12 4l3.8 3.8M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button><span>ចែករំលែក</span></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="card c" id="vExp" hidden>
+    <div class="tick xx">!</div>
+    <p class="big" style="font-size:22px">QR ផុតកំណត់</p>
+    <p class="mer">សូមបង្កើត QR ថ្មីម្តងទៀត</p>
+    <button class="go" id="again2" type="button">បង្កើត QR ថ្មី</button>
+  </section>
+</main>
+<style>
+#vScan{background:#000}
+#vScan .abw{position:absolute;left:0;right:0;top:0;height:76.2%;overflow:hidden;border-radius:0 0 38px 38px;background:#111}
+#vScan .abw .scv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#vScan .abh{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;justify-content:center;padding:calc(max(14px,env(safe-area-inset-top)) + 6px) 16px 0;height:44px}
+#vScan .abh h2{margin:0;font-size:25px;font-weight:700;color:#fff;letter-spacing:.5px;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+#vScan .abh h2 b{font-family:Arial,sans-serif;font-weight:800;letter-spacing:3px;margin-right:6px}
+#vScan .abh h2 b i{color:#e1232e;font-style:normal;margin-left:-1px}
+#vScan .abx{position:absolute;right:14px;top:calc(max(14px,env(safe-area-inset-top)) + 2px);width:44px;height:44px;border:0;background:none;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;z-index:4}
+#vScan .abw .scf{top:30.4%;width:66.7%;max-width:340px;left:50%;transform:translateX(-50%)}
+#vScan .abw .scf i{width:22%;height:22%;border:0 solid #fff;border-radius:0}
+#vScan .abw .scf .c1{border-top:6px solid #fff;border-left:6px solid #fff;border-top-left-radius:30px}
+#vScan .abw .scf .c2{border-top:6px solid #fff;border-right:6px solid #fff;border-top-right-radius:30px}
+#vScan .abw .scf .c3{border-bottom:6px solid #fff;border-left:6px solid #fff;border-bottom-left-radius:30px}
+#vScan .abw .scf .c4{border-bottom:6px solid #fff;border-right:6px solid #fff;border-bottom-right-radius:30px}
+#vScan .abw .scln{display:none}
+#vScan .abb{position:absolute;left:0;right:0;bottom:0;height:23.8%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-start;padding:20px 24px calc(max(8px,env(safe-area-inset-bottom)))}
+#vScan .abr{display:flex;gap:16px}
+#vScan .abp{flex:1;height:42px;border:0;border-radius:21px;background:#1b1b1b;color:#fff;font-family:inherit;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:15px;cursor:pointer;padding:0}
+#vScan .abp svg{width:20px;height:20px;flex:none}
+#vScan .abp.on{background:#5a4a10}
+#vScan .abl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:214px;max-width:100%;margin:35px auto 0}
+#vScan .ab{width:68px;height:34px;zoom:.56;flex:none;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:Arial,Helvetica,sans-serif;font-weight:800;line-height:1;color:#fff;font-size:12px;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+#vScan .sct{bottom:calc(23.8% + 16px)}
+</style>
+<style>
+#vScan .scp{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:rgba(14,26,36,.38);-webkit-backdrop-filter:blur(26px) saturate(1.15);backdrop-filter:blur(26px) saturate(1.15);color:#fff;font-family:"Kantumruy Pro","Noto Sans Khmer",sans-serif}
+#vScan .scp[hidden]{display:none}
+#vScan .scpi{position:relative;width:80px;height:80px}
+#vScan .scpi svg{position:absolute;inset:0;width:100%;height:100%}
+#vScan .scpi u{position:absolute;left:-3px;right:-3px;top:4px;height:2px;border-radius:2px;background:#7ac143;box-shadow:0 0 8px #7ac143;animation:scpl 1.1s ease-in-out infinite alternate}
+@keyframes scpl{from{top:4px}to{top:74px}}
+#vScan .scp p{margin:0;font-size:27px;font-weight:700;letter-spacing:.3px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+</style>
+<div id="vScan" class="scn" hidden role="dialog" aria-label="ABA ស្គែន">
+    <div class="scp" id="scP" hidden role="status" aria-live="polite">
+    <div class="scpi"><svg viewBox="0 0 80 80" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M2 22V14a12 12 0 0 1 12-12h8M58 2h8a12 12 0 0 1 12 12v8M78 58v8a12 12 0 0 1-12 12h-8M22 78h-8A12 12 0 0 1 2 66v-8"/><g fill="#fff" stroke="none"><path fill-rule="evenodd" d="M20 20h14v14H20zM25 25v4h4v-4z"/><path fill-rule="evenodd" d="M46 20h14v14H46zM51 25v4h4v-4z"/><path fill-rule="evenodd" d="M20 46h14v14H20zM25 51v4h4v-4z"/><path d="M46 46h8v5h-3v3h9v6H46zM56 46h4v3h-4z"/></g></svg><u></u></div>
+    <p>កំពុងដំណើរការ...</p>
+  </div>
+  <div class="abw">
+    <video id="scVid" class="scv" playsinline muted autoplay></video>
+    <div class="scf"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></div>
+  </div>
+  <div class="abh"><h2><b>ABA<i>'</i></b> ស្គែន</h2></div>
+  <button type="button" class="abx" id="scBack" aria-label="បិទ"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button type="button" id="scInfo" hidden aria-hidden="true"></button>
+  <div class="abb">
+    <div class="abr">
+      <button type="button" class="abp" id="scTorch" aria-label="ពិល"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1.500 5h-5zM9.500 8v11a1.500 1.500 0 0 0 1.500 1.500h2A1.500 1.500 0 0 0 14.500 19V8"/><path d="M12 11.500v3"/></svg><span>ពិល</span></button>
+      <button type="button" class="abp" id="scPick" aria-label="បើក QR"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM19 14h2v2M14 19h2M18 18h3v3h-3z" fill="#fff" stroke="none"/></svg><span>បើក QR</span></button>
+    </div>
+    <div class="abl"><b class="ab" style="background:#14b48f;font-style:italic;font-size:14px"><span style="background:#fff;color:#14b48f;border-radius:3px;padding:1px 3px;margin-right:2px">E</span>CASH</b><b class="ab" style="background:#0b4a6f;font-size:13px">CASH<span style="font-weight:600">in</span></b><b class="ab" style="background:#1bb8d4;flex-direction:column;font-size:15px"><span style="font-size:6px;font-weight:700;align-self:flex-start;margin-left:14px">ABA'</span><span style="letter-spacing:1px">PAY</span></b><b class="ab" style="background:#e1232e;font-size:15px;letter-spacing:.5px">KH<span style="display:inline-block;width:11px;height:11px;border:2.5px solid #fff;border-radius:50%;margin:0 1px"></span>R</b><b class="ab" style="background:#fff;flex-direction:column;color:#e8731a;font-size:7px"><svg viewBox="0 0 24 16" width="26" height="16"><path d="M1 1h6l3 9 3-9h4l3 9 3-9h1L19 15h-3l-3-8-3 8H7z" fill="#e8731a"/></svg><span><span style="color:#222">true</span>money</span></b><b class="ab" style="background:#10305c"><svg viewBox="0 0 30 30" width="30" height="30"><rect x="3" y="3" width="24" height="24" rx="5" fill="#fff"/><path d="M13 8h4v5h5v4h-5v5h-4v-5H8v-4h5z" fill="#10305c"/></svg></b><b class="ab" style="background:#fff;flex-direction:column;color:#e2147f;font-size:8px"><span style="width:14px;height:14px;border-radius:50%;background:#e2147f;display:block;margin-bottom:2px"></span>DuitNow</b><b class="ab" style="background:#fff;flex-direction:column;color:#c8102e;font-size:10px">VIETQR<span style="color:#1b3d7a;font-size:6px">Global</span></b><b class="ab" style="background:#1a2fc2;font-style:italic;font-size:18px;letter-spacing:.5px">VISA</b><b class="ab" style="background:#fff"><svg viewBox="0 0 40 26" width="36" height="24"><circle cx="14" cy="13" r="10" fill="#eb001b"/><circle cx="26" cy="13" r="10" fill="#f79e1b" fill-opacity=".92"/></svg></b></div>
+  </div>
+  <input type="file" id="scFile" accept="image/*" hidden>
+  <div class="sct" id="scT" hidden></div>
+  <div class="scd" id="scRes" hidden><div class="scdc"><h3>លទ្ធផលស្កេន</h3><pre id="scTxt"></pre><div class="scda"><button type="button" id="scAgain">ស្កេនម្តងទៀត</button><button type="button" id="scCopy">ចម្លង</button></div></div></div>
+</div>
+<style>
+/* ===== v115: ទំព័រទូទាត់ ABA ស្គែន ទម្រង់ថ្មី ===== */
+#vPay{background:linear-gradient(165deg,#1d4f66 0%,#103447 32%,#08202e 65%,#05131c 100%);overflow:hidden;font-family:var(--f)}
+#vPay .pybg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+#vPay .pycoin{position:absolute;left:38%;top:6%;width:86%;aspect-ratio:1;border-radius:50%;background:#3a5a6c;opacity:.55}
+#vPay .pycoin::before{content:"";position:absolute;inset:8%;border-radius:50%;background:#10293a}
+#vPay .pycoin span{position:absolute;left:44%;top:50%;transform:translateY(-52%);font:800 min(80vw,340px)/1 Arial,sans-serif;color:#17415a}
+#vPay .pyh{position:relative;z-index:1;flex:none;display:flex;align-items:center;gap:14px;padding:calc(max(14px,env(safe-area-inset-top)) + 8px) 14px 0}
+#vPay .pyback{width:44px;height:44px;border:0;background:none;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+#vPay .pyh h2{margin:0;font-size:25px;font-weight:700;color:#fff;letter-spacing:.5px}
+#vPay .pyh h2 b{font-family:Arial,sans-serif;font-weight:800;letter-spacing:3px;margin-right:6px}
+#vPay .pyh h2 b i{color:#e1232e;font-style:normal;margin-left:-1px}
+#vPay .pymid{position:relative;z-index:1;flex:none;display:flex;flex-direction:column;align-items:center;padding:0 16px}
+#vPay .pyav{margin-top:18px;width:78px;height:78px;border-radius:50%;border:3px solid #fff;box-sizing:border-box;background:#e1232e;overflow:hidden;display:flex;align-items:center;justify-content:center;font:800 28px/1 Arial,sans-serif;color:#fff}
+#vPay .pyav img{width:100%;height:100%;object-fit:cover;background:#fff}
+#vPay .pynm{margin:10px 0 0;font-size:16px;font-weight:500;letter-spacing:.6px;text-align:center;text-transform:uppercase;word-break:break-word}
+#vPay .pytg{display:flex;gap:2px;margin-top:16px;padding:4px;border-radius:30px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08)}
+#vPay .pytg button{min-width:88px;padding:8px 22px;border:0;border-radius:24px;background:none;color:#dfe9ef;font-weight:700;font-size:16px;line-height:1.3;font-family:inherit;cursor:pointer}
+#vPay .pytg button.on{background:linear-gradient(#f26d62,#d9453f);color:#fff;box-shadow:0 0 18px rgba(240,90,80,.55)}
+#vPay .pytg.lk button:not(.on){opacity:.35}
+#vPay .pytg.lk button{cursor:default}
+#vPay .pyamt{display:flex;align-items:baseline;justify-content:center;gap:2px;margin-top:14px;font:600 46px/1.15 Arial,"Nunito Sans",sans-serif;color:#fff;max-width:100%}
+#vPay .pyamt.z{color:#9aa8b0}
+#vPay .pyamt span{white-space:nowrap}
+#vPay .pyfrom{display:flex;align-items:center;gap:6px;margin-top:22px;font-size:16px;color:#fff;cursor:pointer;flex-wrap:wrap;justify-content:center}
+#vPay .pyfrom b{color:#3fa8e3;font-weight:500;display:flex;align-items:center;gap:6px}
+#vPay .pychv{display:inline-block;width:7px;height:7px;border-right:2px solid #3fa8e3;border-bottom:2px solid #3fa8e3;transform:rotate(45deg);margin:-4px 0 0 2px}
+#vPay .pynote{margin-top:18px;min-width:160px;max-width:86%;height:36px;padding:0 22px;border-radius:20px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.03);color:#3fa8e3;font-weight:600;font-size:15px;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+#vPay .pynote span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#vPay .pyg{position:relative;z-index:1;flex:1;min-height:196px;margin:10px 0 0;padding:0 14px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr)}
+#vPay .pyg button{border:0;background:none;color:#fff;font:400 32px/1 "Nunito Sans",Arial,sans-serif;min-height:44px;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:14px}
+#vPay .pyg button:active{background:rgba(255,255,255,.08)}
+#vPay .pypay{position:relative;z-index:1;flex:none;width:100%;height:calc(54px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);border:0;border-radius:0;background:#e1232e;color:#fff;font-weight:700;font-size:24px;line-height:1;font-family:inherit;cursor:pointer}
+#vPay .pypay:disabled{background:#9b9b9b;cursor:default}
+#vPay .pys{z-index:20}
+#vPay .pyas{width:min(100%,480px);background:#101c25;border-radius:26px 26px 0 0;padding:12px 20px max(22px,env(safe-area-inset-bottom));box-sizing:border-box;color:#fff}
+#vPay .pygrab{width:64px;height:5px;border-radius:3px;background:#46555f;margin:0 auto 22px}
+#vPay .pyas h4{margin:0 2px 18px;padding:0;background:none;text-align:left;font-size:21px;font-weight:700;color:#fff}
+#vPay .pyac{display:flex;align-items:center;width:100%;box-sizing:border-box;margin:0 0 14px;padding:0 18px 0 0;min-height:88px;border:1px solid #2a3945;border-radius:18px;background:#1e2b36;color:#fff;text-align:left;cursor:pointer;overflow:hidden;font-family:inherit}
+#vPay .pyac::before{content:"";align-self:stretch;width:9px;background:var(--bar,#10b6d2);margin-right:20px;flex:none}
+#vPay .pyai{flex:1;min-width:0}
+#vPay .pyac b{display:block;font:600 18px/1.2 "Nunito Sans",Arial,sans-serif;letter-spacing:.6px}
+#vPay .pyac small{display:flex;align-items:center;gap:8px;margin-top:8px;color:#8d9aa5;font:400 16px/1.2 "Nunito Sans",Arial,sans-serif;flex-wrap:wrap}
+#vPay .pyac em{font-style:normal;background:#10b6d2;color:#06222c;border-radius:6px;padding:2px 8px;font-weight:600;font-size:13px;line-height:1.4;font-family:"Kantumruy Pro","Noto Sans Khmer",sans-serif}
+#vPay .pyrd{width:26px;height:26px;border-radius:50%;border:3px solid #8d9aa5;box-sizing:border-box;flex:none}
+#vPay .pyac.on .pyrd{border-color:#3fa8e3;background:radial-gradient(#3fa8e3 0 40%,transparent 44%)}
+#vPay .pyni{width:100%;box-sizing:border-box;height:50px;padding:0 16px;border-radius:14px;border:1px solid #2a3945;background:#1e2b36;color:#fff;font:16px inherit;font-family:inherit;outline:0}
+#vPay .pyni:focus{border-color:#3fa8e3}
+#vPay .pyok2{width:100%;height:50px;margin-top:16px;border:0;border-radius:25px;background:#e1232e;color:#fff;font-weight:700;font-size:18px;font-family:inherit;cursor:pointer}
+#vPay .pok{background:linear-gradient(170deg,#1d4f66,#06161f)}
+</style>
+<div id="vPay" class="py" hidden role="dialog" aria-label="ទូទាត់តាម QR">
+  <div class="pybg" aria-hidden="true"><div class="pycoin"><span id="pyCoin">$</span></div></div>
+  <header class="pyh">
+    <button type="button" class="pyback" id="pyBack" aria-label="ត្រឡប់ក្រោយ"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11.500 5.500L5 12l6.500 6.500"/></svg></button>
+    <h2><b>ABA<i>'</i></b> ស្គែន</h2>
+  </header>
+  <div class="pymid">
+    <div class="pyav" id="pyAv">KP</div>
+    <div class="pynm" id="pyNm">KOB PANHA</div>
+    <div class="pytg" id="pyTg"><button type="button" data-c="KHR">រៀល</button><button type="button" data-c="USD">ដុល្លារ</button></div>
+    <div class="pyamt z" id="pyAmtBox"><span id="pyCu">៛</span><span id="pyAmt">0</span></div>
+    <div class="pyfrom" id="pyRow" role="button" tabindex="0"><span>ទូទាត់ពី:</span><b id="pyAcc">008 735 696 | KHR <i class="pychv"></i></b></div>
+    <button type="button" class="pynote" id="pyNote"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#3fa8e3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM13 8l3 3M4 20h6"/></svg><span id="pyNoteT">ចំណាំ</span></button>
+  </div>
+  <div class="pyg">
+    <button type="button" data-k="1">1</button><button type="button" data-k="2">2</button><button type="button" data-k="3">3</button>
+    <button type="button" data-k="4">4</button><button type="button" data-k="5">5</button><button type="button" data-k="6">6</button>
+    <button type="button" data-k="7">7</button><button type="button" data-k="8">8</button><button type="button" data-k="9">9</button>
+    <button type="button" data-k=".">.</button><button type="button" data-k="0">0</button>
+    <button type="button" data-k="del" aria-label="លុប"><svg viewBox="0 0 28 22" width="30" height="24" aria-hidden="true"><path d="M9 1.500h15a2.500 2.500 0 0 1 2.500 2.500v14a2.500 2.500 0 0 1-2.500 2.500H9L1.500 11z" fill="#fff"/><path d="M13.500 7.500l7 7M20.500 7.500l-7 7" stroke="#0b1d29" stroke-width="2.400" stroke-linecap="round"/></svg></button>
+  </div>
+  <button type="button" class="pypay" id="pyGo" disabled>បង់ឥឡូវ</button>
+  <div class="pys" id="pySh" hidden>
+    <div class="pyas" role="dialog" aria-label="ទូទាត់ជាមួយគណនី">
+      <div class="pygrab"></div>
+      <h4>ទូទាត់ជាមួយគណនី</h4>
+      <button type="button" class="pyac" data-c="USD" style="--bar:#10b6d2"><div class="pyai"><b>KOB PANHA</b><small>008 735 695 | USD <em>គណនីគោល</em></small></div><i class="pyrd"></i></button>
+      <button type="button" class="pyac" data-c="KHR" style="--bar:#a55bc0"><div class="pyai"><b>KOB PANHA</b><small>008 735 696 | KHR</small></div><i class="pyrd"></i></button>
+    </div>
+  </div>
+  <div class="pys" id="pyNs" hidden>
+    <div class="pyas" role="dialog" aria-label="ចំណាំ">
+      <div class="pygrab"></div>
+      <h4>ចំណាំ</h4>
+      <input class="pyni" id="pyNi" type="text" maxlength="60" placeholder="សរសេរចំណាំ (មិនបង្ខំ)" autocomplete="off">
+      <button type="button" class="pyok2" id="pyNok">រួចរាល់</button>
+    </div>
+  </div>
+  <style>
+/* ===== v120: ទំព័រជោគជ័យ ទម្រង់ថ្មី ===== */
+/* v122: ហ្វុនអក្សរ/លេខ ឱ្យដូច ABA */
+#vPay button,#vPay input{font-family:var(--f)}
+#vPay .pyh h2{font-weight:700;font-size:26px}
+#vPay .pynm{font-family:var(--f);font-weight:700;letter-spacing:.6px}
+#vPay .pytg button{font-weight:700;font-size:17px}
+#vPay .pyamt{font-family:var(--f);font-weight:700;font-size:50px}
+#vPay .pyfrom{font-weight:700}
+#vPay .pyfrom b{font-weight:700;font-family:var(--f)}
+#vPay .pynote{font-weight:700}
+#vPay .pyg button{font-family:var(--f);font-weight:600;font-size:34px}
+#vPay .pypay{font-weight:700;font-size:25px}
+#vPay .pyas h4{font-weight:700}
+#vPay .pyac b,#vPay .pyac small{font-family:var(--f);font-weight:700}
+#vPay .pokb{flex-wrap:nowrap;white-space:nowrap;overflow:hidden;gap:4px;padding:calc(env(safe-area-inset-top,0px) + 3px) 10px 3px;font-size:10.5px;line-height:1.3}
+#vPay .pokb b{font-size:10.5px;letter-spacing:.3px}
+#vPay .rkh{font-weight:700}
+#vPay .rka,#vPay .rkn,#vPay .rkr dd{font-family:var(--f)}
+#vPay .rkr dt{font-weight:600}
+#vPay .rkx{font-weight:700}
+#vPay .pok{background:linear-gradient(180deg,#00405f 0%,#052b45 45%,#021524 100%);font-family:var(--f)}
+#vPay .rkc{position:relative;z-index:2;flex:1;overflow-y:auto;display:flex;flex-direction:column;align-items:center;padding:22px 20px max(18px,env(safe-area-inset-bottom))}
+#vPay .rkk{flex:none;width:80px;height:80px;border-radius:50%;background:#77d000;display:flex;align-items:center;justify-content:center}
+#vPay .rkh{margin:8px 0 22px;font-size:34px;font-weight:700;color:#fff;text-align:center}
+#vPay .rkcard{width:100%;max-width:400px;border-radius:24px;background:#101c25;color:#fff;overflow:hidden;position:relative}
+#vPay .rkt{display:flex;align-items:center;gap:14px;padding:22px 20px 14px}
+#vPay .rkav{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid #25343f;box-sizing:border-box;background:#e1232e;overflow:hidden;display:flex;align-items:center;justify-content:center;font:800 16px/1 Arial,sans-serif;color:#fff}
+#vPay .rkav img{width:100%;height:100%;object-fit:cover;background:#fff}
+#vPay .rka{font:700 22px/1.2 "Nunito Sans",Arial,sans-serif;color:#fff}
+#vPay .rka small{font-size:16px;font-weight:700;margin-left:4px}
+#vPay .rkn{margin-top:3px;font:400 15px/1.2 "Nunito Sans",Arial,sans-serif;letter-spacing:.4px;text-transform:uppercase;color:#e8eef2}
+#vPay .rkl{margin:0 16px 22px;padding:16px 12px 12px;border-radius:20px;background:#0b141b;display:flex;align-items:flex-start;justify-content:space-between;position:relative}
+#vPay .rkl::before{content:"";position:absolute;left:44px;right:44px;top:31px;height:2px;background:linear-gradient(90deg,#fff 0 28%,transparent 28% 36%,#fff 36% 64%,transparent 64% 72%,#fff 72%);opacity:.9}
+#vPay .rks{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+#vPay .rkic{position:relative;width:28px;height:28px;margin-bottom:6px;display:flex;align-items:center;justify-content:center}
+#vPay .rkic>b{width:28px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;font:800 7px/1 Arial,sans-serif;color:#fff;letter-spacing:.5px;background:#1c4a7a}
+#vPay .rkic>b.r{border-radius:50%;background:#e1232e}
+#vPay .rkic svg.cl{width:30px;height:24px}
+#vPay .rkic::after{content:"";position:absolute;right:-5px;bottom:-4px;width:13px;height:13px;border-radius:50%;background:#2fae6a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.500l4.500 4.500L19 7.500'/%3E%3C/svg%3E") center/9px no-repeat;border:1.5px solid #0b141b;box-sizing:content-box}
+#vPay .rks span{font-size:11px;font-weight:700;line-height:1.3;color:#fff}
+#vPay .rks em{margin-top:3px;font:normal 400 9.5px/1.25 "Nunito Sans",Arial,sans-serif;color:#9fb0ba}
+#vPay .rkd{position:relative;margin:0;border:0;height:0;border-top:2px dashed #3a4b57}
+#vPay .rkd::before,#vPay .rkd::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:#04243b}
+#vPay .rkd::before{left:-12px}
+#vPay .rkd::after{right:-12px}
+#vPay .rkr{margin:0;padding:12px 20px 14px;display:grid;grid-template-columns:42% 1fr;gap:12px 8px}
+#vPay .rkr dt{margin:0;padding:0;font-size:13px;color:#9fb0ba;align-self:center}
+#vPay .rkr dd{margin:0;padding:0;text-align:left;font:700 14px/1.3 "Nunito Sans","Kantumruy Pro",Arial,sans-serif;color:#fff;word-break:break-word}
+#vPay .rkr dt[hidden],#vPay .rkr dd[hidden]{display:none}
+#vPay .rkact{display:flex;gap:34px;margin:22px 0 14px}
+#vPay .rkb{display:flex;flex-direction:column;align-items:center;gap:8px;border:0;background:none;color:#3fa8e3;font-weight:600;font-size:14px;font-family:inherit;cursor:pointer}
+#vPay .rkb i{width:46px;height:46px;border-radius:50%;background:#17303f;display:flex;align-items:center;justify-content:center}
+#vPay .rkn2{max-width:400px;margin:0 0 14px;font-size:11.5px;line-height:1.5;text-align:center;color:#9fb0ba}
+#vPay .rkx{flex:none;width:100%;max-width:400px;height:54px;border:0;border-radius:16px;background:linear-gradient(#ee5654,#cf3b3a);box-shadow:0 8px 18px -8px rgba(0,0,0,.6);color:#fff;font-weight:700;font-size:18px;font-family:inherit;cursor:pointer}
+</style>
+<div class="pok" id="pyOk" hidden>
+    <div class="pokb"><b>TEST MODE · សាកល្បង</b><span>· មិនមែនការទូទាត់ពិត</span></div>
+    <div class="rkc">
+      <div class="rkk"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#fff" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 12.500l5 5L19.500 7"/></svg></div>
+      <h3 class="rkh">រួចរាល់</h3>
+      <div class="rkcard">
+        <div class="rkt"><div class="rkav" id="pokAv">KP</div><div><div class="rka" id="pokA">0</div><div class="rkn" id="pokN">-</div></div></div>
+        <div class="rkl">
+          <div class="rks"><div class="rkic"><b>ABA</b></div><span>បានផ្ញើចេញ</span><em id="pokT1">-</em></div>
+          <div class="rks"><div class="rkic"><svg class="cl" viewBox="0 0 32 26" fill="#2aa7d8" aria-hidden="true"><path d="M25 22H8a6.500 6.500 0 0 1-1.200-12.900A8 8 0 0 1 22 7.500 7.200 7.200 0 0 1 25 22z"/></svg></div><span>បានផ្ញើបន្ត</span><em id="pokT2">-</em></div>
+          <div class="rks"><div class="rkic"><b class="r">KHQR</b></div><span>បានផ្ញើដល់អ្នកទទួល</span><em id="pokT3">-</em></div>
+        </div>
+        <hr class="rkd">
+        <dl class="rkr">
+          <dt>ថ្ងៃធ្វើប្រតិបត្តិការ:</dt><dd id="pokD">-</dd>
+          <dt>លេខកូដបាគង:</dt><dd id="pokH">-</dd>
+          <dt>ធនាគារទទួល:</dt><dd id="pokB">-</dd>
+          <dt>ទូទាត់ពី:</dt><dd id="pokF">-</dd>
+          <dt id="pokNL" hidden>ចំណាំ:</dt><dd id="pokNt" hidden>-</dd>
+          <dt>លេខកូដប្រតិបត្តិការ:</dt><dd id="pokR">-</dd>
+        </dl>
+      </div>
+      <div class="rkact">
+        <button type="button" class="rkb" id="pokSh"><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#3fa8e3" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.600"/><circle cx="6" cy="12" r="2.600"/><circle cx="18" cy="19" r="2.600"/><path d="M8.300 10.700l7.400-4.400M8.300 13.300l7.400 4.400"/></svg></i>ចែករំលែក</button>
+        <button type="button" class="rkb" id="pokDl"><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#3fa8e3" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10M8 10.500l4 4 4-4M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></i>ទាញយក</button>
+      </div>
+      <p class="rkn2">ទម្រង់សាកល្បងប៉ុណ្ណោះ។ មិនមានការផ្ទេរប្រាក់ពិត ហើយមិនអាចប្រើជាភស្តុតាងនៃការទូទាត់បានទេ។</p>
+      <button type="button" id="pokX" class="rkx">ទំព័រដើម</button>
+    </div>
+    <div class="pokw" aria-hidden="true"></div>
+  </div>
+  <div class="sct" id="pyT" hidden></div>
+</div>
+<div id="vMenu" hidden>
+  <div class="mnh"><h2>ម៉ឺនុយ</h2><img src="/logo.png?v=2" alt=""></div>
+  <div class="mnw">
+    <div class="mnp"><img src="/avatar.jpg" alt="" onerror="this.outerHTML='<div class=mna>K</div>'"><div><b>KAP PANHA</b><span>086 962 408</span></div></div>
+    <div class="mnb"><button type="button"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4L16 5l3 3L8 19zM13 8l3 3M4 20h6"/></svg>ប្តូរព័ត៌មានផ្ទាល់ខ្លួន</button><button type="button"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.100 2.100M16.300 16.300l2.100 2.100M5.600 18.400l2.100-2.100M16.300 7.700l2.100-2.100"/></svg>កំណត់មុខងារផ្សេងៗ</button></div>
+    <div class="mnc">
+      <div class="mnl"><button type="button" class="mni" data-m="lang"><i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="11" height="11" rx="2"/><path d="M6 7h5M8.500 7c0 2-1 3.500-2.500 4M7 9c.6 1 1.500 1.800 3 2.200"/><rect x="10" y="10" width="11" height="11" rx="2"/><path d="M13 18h5M15.500 13v5"/></svg></i><span class="fl">ភាសា<img class="flag" src="/flag-kh.jpg?v=1" alt="ខ្មែរ"></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.800-6 10-6 10z"/><circle cx="12" cy="11" r="2.200"/></svg></i><span>ទីតាំង<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.500v.5"/></svg></i><span>លក្ខខណ្ឌទូទៅ<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 9v9M9.500 9v9M14.500 9v9M19 9v9M3 20h18"/></svg></i><span>ផលិតផល និង សេវាកម្ម<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M4 5h3M10 5h10M4 10h3M10 10h10M4 17h16M4 21h10"/></svg></i><span>សំណួរ-ចម្លើយ<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6M18 14v6M15 17h6"/></svg></i><span>ផ្ញើកម្មវិធីនេះទៅមិត្តភក្តិ<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M4 20V10M9 20V13M14 20V8M19 20V5M4 6l5-3 5 4 5-4"/></svg></i><span>តម្លៃភាគហ៊ុនធនាគារ<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6z"/><path d="M12 9v4M12 16v.5"/></svg></i><span>លក្ខខណ្ឌសុវត្ថិភាព<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.500h5"/></svg></i><span>មតិយោបល់<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v5M12 12l-6 4M12 12l6 4"/></svg></i><span>ណែនាំ<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><span>ទំនាក់ទំនង (២៤/៧)<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.400-1 .9-1 1.700M12 17v.5"/></svg></i><span>របៀបប្រើប្រាស់<em></em></span></button><button type="button" class="mni"><i><svg viewBox="0 0 24 24"><path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.800L12 16.800 6.800 19.600l1-5.800L3.500 9.700l5.900-.8z"/></svg></i><span>ដាក់ពិន្ទុកម្មវិធី<em></em></span></button></div>
+    </div>
+    <div class="mnv">ជំនាន់ទី ៦០<br>កាលបរិច្ឆេទបច្ចុប្បន្នភាព ២០ វិច្ឆិកា ២០២៦<br>លោកអ្នកអាចទាញយក KHQR Pay ជំនាន់ថ្មីបាន</div>
+    <div class="mnv mnv2">KHQR Pay - Credentials</div>
+    <div class="mnbd"><div class="bd dk"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>SECURE<br>PAYMENT</b></div><div class="bd"><img src="/khqr-logo-red.png" alt="KHQR"></div><div class="bd"><img src="/bakong.svg" alt="Bakong" class="bk"><b class="bkt">Bakong</b></div></div>
+  </div>
+</div>
+
+<div class="bso" id="amtSheet" hidden><div class="bs" role="dialog" aria-modal="true" aria-labelledby="bsT">
+  <h3 id="bsT">សូមបញ្ចូលចំនួនទឹកប្រាក់ដែលត្រូវទទួល</h3>
+  <div class="bst" id="bsCur"><button type="button" data-c="USD">$ USD</button><button type="button" data-c="KHR">៛ រៀល</button></div>
+  <div class="bsa" id="bsA"><span id="bsSym">$</span><span id="bsVal"></span><i class="bsc"></i></div>
+  <div class="bse" id="bsErr" role="alert"></div>
+  <button class="bsok" id="bsOk" type="button" disabled>យល់ព្រម</button>
+  <div class="bkp" id="bkp"><button type="button" data-k="1">1</button><button type="button" data-k="2">2</button><button type="button" data-k="3">3</button><button type="button" data-k="4">4</button><button type="button" data-k="5">5</button><button type="button" data-k="6">6</button><button type="button" data-k="7">7</button><button type="button" data-k="8">8</button><button type="button" data-k="9">9</button><button type="button" data-k="." id="bkDot" class="nb">.</button><button type="button" data-k="0">0</button><button type="button" data-k="b" class="nb" aria-label="លុប"><svg viewBox="0 0 28 20" width="30" height="22" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1h15a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H9L1 10z"/><path d="M14 6.5l7 7M21 6.5l-7 7"/></svg></button></div>
+</div></div>
+<div class="ov" id="popup" role="dialog" aria-modal="true" aria-labelledby="popT" hidden>
+  <div class="pop">
+    <div class="okc"><svg viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/></svg></div>
+    <h2 id="popT">បង់ប្រាក់ជោគជ័យ!</h2>
+    <p class="mer">ទទួលបានការបង់ប្រាក់រួចរាល់</p>
+    <p class="pa" id="pamt"></p>
+    <div class="rows">
+      <div id="rNote" hidden><span>ចំណាំ</span><b id="pnote"></b></div>
+      <div><span>ម៉ោង</span><b id="ptime"></b></div>
+      <div><span>លេខយោង</span><b id="pref"></b></div>
+    </div>
+    <button class="go" id="popOk" type="button" style="margin-top:0">រួចរាល់</button>
+  </div>
+</div>
+<footer><b>__SITE_TITLE__</b> · ទទួលប្រាក់តាម Bakong KHQR<br>ការបង់ប្រាក់ត្រូវបានផ្ទៀងផ្ទាត់ដោយប្រព័ន្ធធនាគារជាតិនៃកម្ពុជា · © KHQR Pay</footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var cur='USD',pid=null,pollT=null,tickT=null,exp=0,last=null,lastQr='',logo=null;
+var CHIPS={USD:[1,2,5,10,20],KHR:[4000,10000,20000,40000,100000]};
+var KEY='khqr_pay_id',FONT='"Nunito Sans Local","Nunito Sans","Noto Sans Khmer",system-ui,sans-serif';
+function num(a,c){return c==='USD'?Number(a).toFixed(2):Math.round(Number(a)).toLocaleString('en-US');}
+function fmt(a,c){return c==='USD'?'$'+num(a,c):num(a,c)+' ៛';}
+var pushed=false;
+function openUrl(){try{if(location.pathname!=='/khqr'){history.pushState({khqr:1},'','/khqr');pushed=true;}}catch(e){}}
+function closeUrl(){try{if(location.pathname==='/khqr'){if(pushed){pushed=false;history.back();}else history.replaceState(null,'','/');}}catch(e){}}
+function show(v){
+  var wasOpen=!$('vQr').hidden;
+  document.body.classList.toggle('qrmode',v==='vQr');
+  $('vForm').hidden=(v==='vQr'||v==='vExp');   /* កាត KHQR = ទំព័រដាច់ដោយឡែក (/khqr) */
+  document.body.classList.toggle('sheet',!$('vForm').hidden);
+  $('vQr').hidden=(v!=='vQr');$('vExp').hidden=(v!=='vExp');
+  if(v==='vQr'){openUrl();if(!wasOpen)setTimeout(function(){try{$('qx').focus();}catch(e){}},0);}
+  else closeUrl();
+}
+function store(v){try{if(v)localStorage.setItem(KEY,v);else localStorage.removeItem(KEY);}catch(e){}}
+function stored(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+function api(method,url,body){
+  return fetch(url,{method:method,headers:body?{'Content-Type':'application/json'}:undefined,body:body?JSON.stringify(body):undefined})
+    .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok){var e=new Error(j.message||'មានបញ្ហា');e.status=r.status;throw e;}return j;});});
+}
+/* logo ផ្លូវការ (ស្រេចចិត្ត): ដាក់ public/khqr-logo.png */
+(function(){var i=new Image();i.onload=function(){logo=i;$('klogoImg').src=i.src;$('klogoImg').style.display='block';$('klogoTxt').style.display='none';};i.src='/khqr-logo.png';})();
+
+var bk=null,usd=null;(function(){var i=new Image();i.onload=function(){bk=i;};i.src='/bakong.svg';var j=new Image();j.onload=function(){usd=j;};j.src='/qr-logo.svg';})();
+function setCur(c){
+  $('kdot').style.visibility=c==='USD'?'':'hidden';
+  cur=c;
+  [].forEach.call($('seg').children,function(b){b.className=(b.getAttribute('data-c')===c)?'on':'';});
+  $('sym').textContent=c==='USD'?'$':'៛';
+  $('amount').placeholder=c==='USD'?'0.00':'0';
+  $('amount').setAttribute('inputmode',c==='USD'?'decimal':'numeric');
+  $('amount').value='';$('err').textContent='';
+  $('chips').textContent='';
+  CHIPS[c].forEach(function(v){
+    var b=document.createElement('button');b.type='button';
+    b.textContent=c==='USD'?'$'+v:v.toLocaleString('en-US')+' ៛';
+    b.onclick=function(){$('amount').value=String(v);};
+    $('chips').appendChild(b);
+  });
+}
+function stop(){clearTimeout(pollT);clearInterval(tickT);pollT=null;tickT=null;}
+function reset(){try{history.replaceState(null,'',location.pathname);}catch(e){}stop();pid=null;last=null;lastQr='';store(null);$('amount').value='';$('err').textContent='';show('vForm');}
+function startTick(){
+  clearInterval(tickT);
+  function t(){var s=Math.max(0,Math.floor((exp-Date.now())/1000));$('timer').textContent=('0'+Math.floor(s/60)).slice(-2)+':'+('0'+(s%60)).slice(-2);if(s===0)$('qrImg').style.opacity='.08';}
+  t();tickT=setInterval(t,1000);
+}
+function render(d){
+  if(d.status==='PAID'){stop();store(null);last=null;lastQr='';pid=null;paidPopup(d);return;}
+  if(d.status==='EXPIRED'){stop();store(null);show('vExp');return;}
+  if(d.status==='CANCELLED'){reset();return;}
+  var st=d.type==='static';
+  pid=d.id;store(d.id);exp=d.expiresAt;last=d;
+  if(d.qrImage&&d.qrImage!==lastQr){lastQr=d.qrImage;$('qrImg').src=d.qrImage;}
+  $('kname').textContent=d.merchant||'';
+  $('kamt').textContent=st?'0':num(d.amount,d.currency);$('expRow').hidden=st;
+  $('kcur').textContent=st?'':d.currency;
+  $('ksym').querySelector('img').src='/bakong.svg';   /* Logo Bakong ជានិច្ច ទោះ $ ឬ ៛ */
+  
+  $('dly').hidden=!d.delayed;$('qrImg').style.opacity='';$('qnote').hidden=!d.note;$('qnote').textContent=d.note||'';
+  show('vQr');
+  if(st){stop();try{history.replaceState(null,'','#'+d.code);}catch(e){}return;}
+  startTick();
+  clearTimeout(pollT);pollT=setTimeout(poll,2000);
+}
+function paidPopup(d){
+  try{closeSheet();}catch(e){}
+  try{totAdd(d);}catch(e){}
+  $('amount').value='';$('err').textContent='';show('vForm');
+  $('pamt').textContent=fmt(d.amount,d.currency);
+  $('rNote').hidden=!d.note;$('pnote').textContent=d.note||'';
+  $('ptime').textContent=new Date(d.paidAt||Date.now()).toLocaleString('en-GB',{hour12:false});
+  $('pref').textContent=d.code||String(d.id||'').slice(0,8).toUpperCase();
+  $('popup').hidden=false;$('popOk').focus();
+  try{if(navigator.vibrate)navigator.vibrate([120,60,120]);}catch(e){}
+}
+function closePopup(){$('popup').hidden=true;}
+var busy=0;
+function poll(force){
+  if(!pid)return;
+  if(busy&&Date.now()-busy<10000)return;
+  busy=Date.now();clearTimeout(pollT);
+  api('GET','/api/v1/qr/'+encodeURIComponent(pid)+(force===true?'?now=1':'')).then(function(d){busy=0;render(d);}).catch(function(e){
+    busy=0;
+    if(e.status===404){reset();return;}
+    pollT=setTimeout(poll,4000);
+  });
+}
+/* ត្រឡប់ពីកម្មវិធីធនាគារមកទំព័រនេះវិញ → ពិនិត្យភ្លាមៗ (browser មើលទូរស័ព្ទ ផ្អាក timer ពេលនៅផ្ទៃក្រោយ) */
+function wake(){if(pid&&!$('vQr').hidden)poll(true);}
+document.addEventListener('visibilitychange',function(){if(!document.hidden)wake();});
+window.addEventListener('focus',wake);window.addEventListener('pageshow',wake);window.addEventListener('online',wake);
+
+/* ===== ទាញយកកាត KHQR ជា PNG (សមាមាត្រ 20:29 ដូច spec) ===== */
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
+function drawCard(d){
+  return new Promise(function(res,rej){
+    var fonts=document.fonts&&document.fonts.load?Promise.all(['800 20px "Nunito Sans Local"','400 20px "Nunito Sans Local"','800 20px "Nunito Sans"','400 20px "Nunito Sans"','400 20px "Noto Sans Khmer"'].map(function(f){return document.fonts.load(f).catch(function(){});})).then(function(){}):Promise.resolve();
+    fonts=Promise.race([fonts,new Promise(function(r){setTimeout(r,1500);})]);
+    var im=new Image();
+    im.onload=function(){Promise.all([fonts,new Promise(function(r){if(bk)return r();var t=setInterval(function(){if(bk){clearInterval(t);r();}},50);setTimeout(function(){clearInterval(t);r();},1500);})]).then(function(){
+      var W=800,H=1160,u=H/100,cv=document.createElement('canvas');cv.width=W;cv.height=H;
+      var x=cv.getContext('2d'),L=10*u;
+      rr(x,0,0,W,H,3.9*u);x.fillStyle='#fff';x.fill();
+      x.save();x.clip();
+      x.fillStyle='#E1232E';x.fillRect(0,0,W,12*u);
+      var t=5.8*u;x.beginPath();x.moveTo(W-t,12*u);x.lineTo(W,12*u);x.lineTo(W,12*u+t);x.closePath();x.fill();
+      x.restore();
+      x.fillStyle='#fff';x.textBaseline='middle';x.textAlign='center';
+      if(logo&&logo.naturalHeight){var lh=4.4*u,lw=lh*logo.naturalWidth/logo.naturalHeight;x.drawImage(logo,(W-lw)/2,6*u-lh/2,lw,lh);}
+      else{x.font='800 '+(4.4*u)+'px '+FONT;x.fillText('K H Q R',W/2,6.1*u);}
+      x.textAlign='left';x.textBaseline='alphabetic';
+      var top=16.6*u,name=d.merchant||'';
+      x.font='400 '+(3*u)+'px '+FONT;x.fillStyle='#111';
+      while(name.length>1&&x.measureText(name).width>W-2*L)name=name.slice(0,-1);
+      x.fillText(name,L,top+3*u);
+      var n=d.amount==null?'0':num(d.amount,d.currency);
+      x.font='800 '+(6.5*u)+'px '+FONT;x.fillStyle='#000';x.fillText(n,L,top+3.75*u+.8*u+6.2*u);
+      var w=x.measureText(n).width;
+      x.font='400 '+(3*u)+'px '+FONT;x.fillStyle='#111';if(d.amount!=null)x.fillText(d.currency,L+w+1.5*u,top+3.75*u+.8*u+6.2*u);
+      x.strokeStyle='#bdbdbd';x.lineWidth=.25*u;x.setLineDash([1.2*u,1.2*u]);x.beginPath();x.moveTo(0,34*u);x.lineTo(W,34*u);x.stroke();x.setLineDash([]);
+      var qw=W-2*L,qy=42*u;x.imageSmoothingEnabled=false;x.drawImage(im,L,qy,qw,qw);x.imageSmoothingEnabled=true;
+      var cx=L+qw/2,cy=qy+qw/2,r=qw*.09;
+      x.fillStyle='#fff';x.beginPath();x.arc(cx,cy,r+.7*u,0,6.2832);x.fill();
+      var lg=bk;if(lg){var R=r+.7*u;x.drawImage(lg,cx-R,cy-R,2*R,2*R);}
+      res(cv);
+    });};
+    im.onerror=function(){rej(new Error('img'));};
+    im.src=d.qrImage;
+  });
+}
+$('dl').onclick=function(){
+  if(!last||!last.qrImage)return;
+  var d=last,b=$('dl');b.disabled=true;
+  drawCard(d).then(function(cv){cv.toBlob(function(bl){
+    var fn='khqr-'+d.currency+'-'+num(d.amount,d.currency).replace(/,/g,'')+'.png';
+    if(window.KHQRApp&&KHQRApp.save){var fr=new FileReader();fr.onload=function(){KHQRApp.save(fr.result,fn);};fr.readAsDataURL(bl);return;}   /* ក្នុង Android App */
+    var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download=fn;
+    document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1500);
+  },'image/png');}).catch(function(){}).then(function(){b.disabled=false;});
+};
+
+$('seg').addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(c&&c!==cur)setCur(c);});
+var mode='dyn';
+$('mode').addEventListener('click',function(e){var m=e.target.getAttribute&&e.target.getAttribute('data-m');if(!m||m===mode)return;mode=m;
+  [].forEach.call($('mode').children,function(b){b.className=(b.getAttribute('data-m')===m)?'on':'';});
+  $('amtBox').hidden=(m==='st');$('go').textContent=(m==='st')?'បង្កើត QR ថេរ':'បង្កើត QR';$('err').textContent='';});
+$('go').onclick=function(){
+  if(mode==='st'){
+    $('err').textContent='';$('go').disabled=true;
+    api('POST','/api/v1/qr',{type:'static',currency:cur,note:''}).then(render)
+      .catch(function(e){$('err').textContent=e.message;}).then(function(){$('go').disabled=false;});
+    return;
+  }
+  var raw=$('amount').value.replace(/,/g,'').trim(),n=Number(raw);
+  if(!raw||!isFinite(n)||n<=0){$('err').textContent='សូមបញ្ចូលទឹកប្រាក់ឲ្យត្រឹមត្រូវ';return;}
+  $('err').textContent='';$('go').disabled=true;
+  api('POST','/api/v1/qr',{amount:n,currency:cur,note:''}).then(render)
+    .catch(function(e){$('err').textContent=e.message;}).then(function(){$('go').disabled=false;});
+};
+/* QR ថេរ: KHQR មួយមានរូបិយប័ណ្ណតែមួយ ដូច្នេះមាន QR ថេរ $ និង ៛ ដាច់ដោយឡែក ប្តូរបានដោយប៊ូតុង */
+var stCache={},_render=render;
+render=function(d){_render(d);var st=d&&d.type==='static'&&d.status!=='PAID'&&d.status!=='EXPIRED'&&d.status!=='CANCELLED';
+  if(st)stCache[d.currency]=d;
+  $('stSw').hidden=true;   /* QR ថេរមួយ: មិនមានប៊ូតុងប្តូរ $ ៛ */
+  if(st)[].forEach.call($('stSw').children,function(b){b.className=b.getAttribute('data-c')===d.currency?'on':'';});};
+function makeStatic(c){return api('POST','/api/v1/qr',{type:'static',currency:c,note:''}).then(render);}
+$('stSw').addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(!c||(last&&last.currency===c))return;
+  if(stCache[c]){render(stCache[c]);return;}
+  [].forEach.call($('stSw').children,function(b){b.disabled=true;});
+  makeStatic(c).catch(function(){}).then(function(){[].forEach.call($('stSw').children,function(b){b.disabled=false;});});});
+/* ប៊ូតុងស្កេន: ចុចតែម្ដង បង្កើត QR ថេរ ស្វ័យប្រវត្តិ តាមរូបិយប័ណ្ណដែលបានជ្រើស */
+$('qbtn').onclick=function(){var b=$('qbtn');if(b.disabled)return;b.disabled=true;$('err').textContent='';
+  api('POST','/api/v1/qr',{type:'static',currency:'USD',note:''}).then(render)
+    .catch(function(e){$('err').textContent=(e&&e.message)||'បង្កើត QR មិនបានសម្រេច';})
+    .then(function(){b.disabled=false;});
+};
+$('kp').addEventListener('click',function(e){var k=e.target.getAttribute&&e.target.getAttribute('data-k');if(k===null)return;
+  var a=$('amount'),v=a.value,usd=cur==='USD';
+  if(k==='b')v=v.slice(0,-1);
+  else if(k==='.'){if(!usd||v.indexOf('.')>=0)return;v=(v||'0')+'.';}
+  else{if(usd&&v.indexOf('.')>=0&&v.split('.')[1].length>=2)return;if(v.replace('.','').length>=9)return;v=(v==='0')?k:v+k;}
+  a.value=v;$('err').textContent='';});
+$('amount').addEventListener('input',function(){var v=this.value.replace(cur==='KHR'?/[^0-9]/g:/[^0-9.]/g,''),i=v.indexOf('.');if(i>=0)v=v.slice(0,i+1)+v.slice(i+1).replace(/\./g,'').slice(0,2);this.value=v.slice(0,12);$('err').textContent='';});
+$('amount').addEventListener('keydown',function(e){if(e.key==='Enter')$('go').click();});
+$('again2').onclick=reset;$('popOk').onclick=closePopup;
+$('popup').addEventListener('click',function(e){if(e.target===$('popup'))closePopup();});
+document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(!$('amtSheet').hidden){closeSheet();return;}if(!$('popup').hidden)closePopup();else if(!$('vQr').hidden)closeQr();});
+setCur('USD');
+/* សរុបប្រាក់ទទួលបាន: កត់ត្រាតែលើឧបករណ៍នេះ (localStorage) · ប៊ូតុងភ្នែក = លាក់/បង្ហាញ */
+var TK='khqr_pay_tot',HK='khqr_pay_hide';
+/* ទឹកប្រាក់ដើមបង្ហាញលើកាត: កែលេខនៅទីនេះ (KHR = រៀល, USD = ដុល្លារ) */
+var BASE={KHR:4000000,USD:8742};
+function totGet(){try{var t=JSON.parse(localStorage.getItem(TK)||'null');if(t&&t.t&&Array.isArray(t.ids))return t;}catch(e){}return {t:{KHR:0,USD:0},ids:[]};}
+function totAdd(d){if(!d||!(Number(d.amount)>0))return;var t=totGet(),id=d.id||d.code;if(id&&t.ids.indexOf(id)>=0)return;
+  var c=d.currency==='KHR'?'KHR':'USD';t.t[c]=Math.round((Number(t.t[c])+Number(d.amount))*100)/100;if(id){t.ids.push(id);t.ids=t.ids.slice(-200);}
+  try{localStorage.setItem(TK,JSON.stringify(t));}catch(e){}renderBal();}
+var SK='khqr_pay_spent';
+function spGet(){try{var s=JSON.parse(localStorage.getItem(SK)||'null');if(s)return{KHR:Number(s.KHR)||0,USD:Number(s.USD)||0};}catch(e){}return{KHR:0,USD:0};}
+function balNow(){var t=totGet().t,s=spGet();return{KHR:Math.round(((t.KHR||0)+BASE.KHR-s.KHR)*100)/100,USD:Math.round(((t.USD||0)+BASE.USD-s.USD)*100)/100};}
+/* ទូទាត់សាកល្បង: កាត់លុយសាកល្បងពីសមតុល្យ (មិនមែនលុយពិត) */
+window.khqrBalance=balNow;
+window.khqrSpend=function(c,a){var s=spGet(),k=c==='USD'?'USD':'KHR';s[k]=Math.round((s[k]+Number(a))*100)/100;try{localStorage.setItem(SK,JSON.stringify(s));}catch(e){}renderBal();};
+function renderBal(){var h=false;try{h=localStorage.getItem(HK)!=='0';}catch(e){}
+  var b=balNow(),k=b.KHR,u=b.USD,F={minimumFractionDigits:2,maximumFractionDigits:2};
+  $('wbKhr').textContent=h?'':(k>0?k.toLocaleString('en-US',F):'0');
+  $('wbUsd').textContent=h?'':(u>0?u.toLocaleString('en-US',F):'0');
+  $('wbKhr').parentNode.className='wn'+(h?' hid':(!k?' z':''));$('wbUsd').parentNode.className='wn'+(h?' hid':(!u?' z':''));
+  $('eyeSl').style.display=h?'':'none';fitBal();}
+/* បង្ហាញលេខពេញ មិនកាត់ (...): បន្ថយទំហំអក្សរស្វ័យប្រវត្តិបើលេខវែងពេក */
+function fitBal(){['wbKhr','wbUsd'].forEach(function(id){var b=$(id),w=b.parentNode,i=w.querySelector('i');b.style.fontSize='';if(w.classList.contains('hid'))return;
+  var av=(w.parentNode.clientWidth||300)-52,s=34;b.style.fontSize=s+'px';while(s>16&&(b.offsetWidth+i.offsetWidth)>av){s--;b.style.fontSize=s+'px';}});}
+window.addEventListener('resize',function(){fitBal();});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fitBal();});
+$('eye').onclick=function(){try{localStorage.setItem(HK,localStorage.getItem(HK)!=='0'?'0':'1');}catch(e){}renderBal();};
+renderBal();
+/* ប៊ូតុងមុខងារ: "ទូទាត់តាម QR" = បង្កើត QR ដូចប៊ូតុង Q · ផ្សេងទៀតបង្ហាញសារ "ឆាប់ៗ" */
+var hxT=null;
+[].forEach.call(document.querySelectorAll('.hx'),function(b){b.onclick=function(){
+  if(b.getAttribute('data-t')==='qr'){$('qbtn').click();return;}
+  var t=$('hxt');t.hidden=false;clearTimeout(hxT);hxT=setTimeout(function(){t.hidden=true;},1800);};});
+function closeQr(){var id=pid;if(id)api('POST','/api/v1/qr/'+encodeURIComponent(id)+'/cancel').catch(function(){});reset();}
+$('qx').onclick=closeQr;
+/* ផ្ទាំងបញ្ចូលចំនួនទឹកប្រាក់ (bottom sheet) ពេលចុច "កំណត់ចំនួនទឹកប្រាក់" ក្រោមកាត KHQR */
+var bsv='',bsc='USD',bsBusy=false;
+function bsFmt(){if(!bsv)return bsv;if(bsc==='KHR')return Number(bsv).toLocaleString('en-US');var p=String(bsv).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');return p.join('.');}
+function bsRender(){
+  $('bsVal').textContent=bsFmt();$('bsA').className='bsa'+(bsv?' has':'');
+  $('bsSym').textContent=bsc==='USD'?'$':'៛';
+  $('bkDot').style.visibility=bsc==='USD'?'':'hidden';
+  [].forEach.call($('bsCur').children,function(b){b.className=b.getAttribute('data-c')===bsc?'on':'';});
+  $('bsOk').disabled=bsBusy||!(Number(bsv)>0);
+}
+function openSheet(){bsc=(last&&last.currency)||cur;bsv='';bsBusy=false;$('bsErr').textContent='';bsRender();$('amtSheet').hidden=false;}
+function closeSheet(){$('amtSheet').hidden=true;}
+$('bsCur').addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(!c||c===bsc)return;bsc=c;bsv='';$('bsErr').textContent='';bsRender();});
+$('bkp').addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button');if(!b)return;var k=b.getAttribute('data-k'),usd=bsc==='USD',v=bsv;
+  if(k==='b')v=v.slice(0,-1);
+  else if(k==='.'){if(!usd||v.indexOf('.')>=0)return;v=(v||'0')+'.';}
+  else{if(usd&&v.indexOf('.')>=0&&v.split('.')[1].length>=2)return;if(v.replace('.','').length>=9)return;v=(v==='0')?k:v+k;}
+  bsv=v;$('bsErr').textContent='';bsRender();});
+$('amtSheet').addEventListener('click',function(e){if(e.target===$('amtSheet'))closeSheet();});
+$('bsOk').onclick=function(){
+  var n=Number(bsv);if(!(n>0)||bsBusy)return;
+  bsBusy=true;bsRender();var old=last;
+  api('POST','/api/v1/qr',{amount:n,currency:bsc,note:''}).then(function(d){
+    closeSheet();render(d);
+    if(old&&old.type!=='static'&&old.id&&old.id!==d.id)api('POST','/api/v1/qr/'+encodeURIComponent(old.id)+'/cancel').catch(function(){});
+  }).catch(function(e){$('bsErr').textContent=(e&&e.message)||'បង្កើត QR មិនបានសម្រេច';})
+  .then(function(){bsBusy=false;bsRender();});
+};
+$('qset').onclick=openSheet;
+$('qshare').onclick=function(){
+  if(!last||!last.qrImage)return;
+  var d=last,b=$('qshare');b.disabled=true;
+  drawCard(d).then(function(cv){cv.toBlob(function(bl){
+    var f=null;try{f=new File([bl],'khqr-'+d.currency+'-'+num(d.amount,d.currency).replace(/,/g,'')+'.png',{type:'image/png'});}catch(e){}
+    if(f&&navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:'KHQR'}).catch(function(){});
+    else $('dl').click();   /* browser មិនគាំទ្រចែករំលែករូប → ទាញយកជំនួស */
+  },'image/png');}).catch(function(){}).then(function(){b.disabled=false;});
+};
+/* ប៊ូតុង Back របស់ browser = ត្រឡប់ពីទំព័រ /khqr ទៅទម្រង់ · Forward ទៅ /khqr ពេលគ្មានកាត = ត្រឡប់ទៅ / */
+window.addEventListener('popstate',function(){
+  if(!$('vQr').hidden&&location.pathname!=='/khqr'){pushed=false;closeQr();}
+  else if($('vQr').hidden&&location.pathname==='/khqr'){try{history.replaceState(null,'','/');}catch(e){}}
+});
+
+fetch('/api/v1/shop').then(function(r){return r.json();}).then(function(j){var n=j.name||j.title||'';
+  $('avS').textContent=(n.trim()[0]||'K').toUpperCase();}).catch(function(){});
+/* refresh = កាត KHQR បាត់ ត្រឡប់ទៅទម្រង់វិញ (មិនស្តារ QR ចាស់) */
+if(location.pathname==='/khqr'){
+  var sid=stored();
+  if(sid){pid=sid;poll(true);}            /* refresh នៅ /khqr = ស្តារកាត QR ដែលនៅមានសុពលភាព */
+  else{try{history.replaceState(null,'','/');}catch(e){}}
+}else{
+  store(null);try{if(location.hash)history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+}
+})();
+</script>
+<script>(function(){var i=document.getElementById('amount');if(!i)return;
+function fit(){var n=i.value.length,s=n>10?44:n>8?54:n>6?66:n>4?76:84;if(window.innerHeight<640)s=Math.min(s,64);i.style.fontSize=s+'px';}
+i.addEventListener('input',fit);window.addEventListener('load',fit);
+new MutationObserver(fit).observe(i,{attributes:true});
+document.getElementById('seg').addEventListener('click',function(){setTimeout(fit,0);});
+})();</script>
+<script>(function(){
+var b=document.getElementById('inst'),hint=document.getElementById('iosHint'),dp=null;
+var app=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+if(app)return;
+if(ios)b.hidden=false;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false;});
+window.addEventListener('appinstalled',function(){b.hidden=true;hint.hidden=true;});
+b.onclick=function(){
+  if(dp){dp.prompt();dp.userChoice.then(function(){dp=null;b.hidden=true;});}
+  else if(ios){hint.hidden=!hint.hidden;}
+};
+})();</script>
+<script>(function(){var t=document.getElementById('hxt'),h=null,m=document.getElementById('vMenu'),bs=[].slice.call(document.querySelectorAll('.bi'));
+function toast(){t.textContent='មុខងារនេះនឹងមកដល់ឆាប់ៗ';t.hidden=false;clearTimeout(h);h=setTimeout(function(){t.hidden=true;},1800);}
+function tab(n){bs.forEach(function(x){x.classList.toggle('on',x.getAttribute('data-n')===n)});m.hidden=n!=='menu';var tc=document.querySelector('meta[name=theme-color]');if(tc)tc.setAttribute('content',n==='menu'?'#0a98ae':'#0a9cb0');if(n==='menu')m.scrollTop=0;}
+[].forEach.call(document.querySelectorAll('.bi,.bbot'),function(b){b.onclick=function(){var n=b.getAttribute('data-n');
+ if(n==='home'){tab('home');var f=document.getElementById('vForm');if(f&&f.scrollTo)f.scrollTo({top:0,behavior:'smooth'});return;}
+ if(n==='menu'){tab('menu');return;}toast();};});
+[].forEach.call(m.querySelectorAll('button:not(.mni .x)'),function(b){b.onclick=toast;});})();</script>
+<script>(function(){var b=document.getElementById('bell'),t=document.getElementById('hxt'),h=null;if(!b)return;b.onclick=function(){document.getElementById('bdot').hidden=true;t.textContent='មិនមានសារជូនដំណឹងថ្មី';t.hidden=false;clearTimeout(h);h=setTimeout(function(){t.hidden=true;t.textContent='មុខងារនេះនឹងមកដល់ឆាប់ៗ';},1800);};})();</script>
+
+<script>(function(){
+var $=function(i){return document.getElementById(i)},sc=$('vScan'),vid=$('scVid'),stream=null,det=null,timer=null,busy=false,done=false,tOn=false,tT=null,pTm=null;
+if('BarcodeDetector' in window){try{det=new BarcodeDetector({formats:['qr_code']});}catch(e){det=null;}}
+function msg(m){var t=$('scT');t.textContent=m;t.hidden=false;clearTimeout(tT);tT=setTimeout(function(){t.hidden=true;},2400);}
+function stop(){clearInterval(timer);timer=null;if(stream){stream.getTracks().forEach(function(t){t.stop();});stream=null;}vid.srcObject=null;tOn=false;$('scTorch').classList.remove('on');}
+function found(v){if(window.parseKhqr&&/^0002/.test(v)){var inf=window.parseKhqr(v);if(inf){done=true;$('scP').hidden=false;clearTimeout(pTm);pTm=setTimeout(function(){close();$('scP').hidden=true;window.openKhqrPay(inf);},1500);return;}}done=true;$('scTxt').textContent=v;$('scRes').hidden=false;}
+function loop(){clearInterval(timer);timer=setInterval(function(){if(!det||busy||done||!vid.videoWidth)return;busy=true;det.detect(vid).then(function(r){busy=false;if(r&&r.length&&r[0].rawValue)found(r[0].rawValue);}).catch(function(){busy=false;});},400);}
+function start(){done=false;$('scRes').hidden=true;$('scP').hidden=true;
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){msg('ឧបករណ៍នេះមិនគាំទ្រកាមេរ៉ា');return;}
+ navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}},audio:false}).then(function(s){stream=s;vid.srcObject=s;var p=vid.play&&vid.play();if(p&&p.catch)p.catch(function(){});if(det)loop();else msg('browser នេះមិនគាំទ្រការអានកូដ QR');}).catch(function(){msg('មិនអាចបើកកាមេរ៉ាបានទេ សូមអនុញ្ញាតកាមេរ៉ា');});}
+var tcOld=null;
+function fsOn(){}
+function fsOff(){try{var f=document.exitFullscreen||document.webkitExitFullscreen;if(f&&(document.fullscreenElement||document.webkitFullscreenElement)){var r=f.call(document);if(r&&r.catch)r.catch(function(){});}}catch(e){}}
+function open(){sc.hidden=false;var tc=document.querySelector('meta[name=theme-color]');if(tc){tcOld=tc.getAttribute('content');tc.setAttribute('content','#000000');}fsOn();start();}
+function close(){stop();sc.hidden=true;var tc=document.querySelector('meta[name=theme-color]');if(tc&&tcOld){tc.setAttribute('content',tcOld);}tcOld=null;fsOff();}
+var q=document.querySelector('.hx[data-t="qr"]');if(q)q.onclick=open;
+$('scBack').onclick=function(){clearTimeout(pTm);$('scP').hidden=true;close();};
+$('scInfo').onclick=function(){msg('តម្រង់កាមេរ៉ាទៅកូដ QR ដើម្បីស្កេន');};
+$('scAgain').onclick=function(){done=false;$('scRes').hidden=true;};
+$('scCopy').onclick=function(){var v=$('scTxt').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){msg('បានចម្លង');}).catch(function(){});}};
+$('scTorch').onclick=function(){var tr=stream&&stream.getVideoTracks()[0],c=tr&&tr.getCapabilities?tr.getCapabilities():null;
+ if(c&&c.torch){tOn=!tOn;tr.applyConstraints({advanced:[{torch:tOn}]}).catch(function(){});this.classList.toggle('on',tOn);}else msg('ឧបករណ៍នេះមិនគាំទ្រពន្លឺ');};
+$('scPick').onclick=function(){$('scFile').click();};
+$('scFile').onchange=function(){var f=this.files&&this.files[0];this.value='';if(!f)return;
+ if(!det||!window.createImageBitmap){msg('browser នេះមិនគាំទ្រការអានកូដ QR');return;}
+ createImageBitmap(f).then(function(b){return det.detect(b);}).then(function(r){if(r&&r.length&&r[0].rawValue)found(r[0].rawValue);else msg('រកមិនឃើញកូដ QR ក្នុងរូបនេះទេ');}).catch(function(){msg('មិនអាចអានរូបនេះបានទេ');});};
+document.addEventListener('visibilitychange',function(){if(document.hidden&&!sc.hidden)close();});
+})();</script>
+<script>(function(){
+var $=function(i){return document.getElementById(i)},PAYACC='086 962 408',PAYBAL={KHR:4000000,USD:8742};
+var EYEO='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg>',EYEC='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c3.500 4.500 14.500 4.500 18 0M6 13.500l-1.800 2.600M10 15.200l-.7 3M14 15.200l.7 3M18 13.500l1.800 2.600"/></svg>';
+var cur='KHR',acc='KHR',str='',locked=false,hide=false,tT=null,py=$('vPay'),note='',ACCNO={USD:'008 735 695',KHR:'008 735 696'};
+/* អត្រាប្តូរប្រាក់ (សាកល្បង): 1 $ = RATE ៛ · កែលេខនៅទីនេះ */
+var RATE=4000;
+/* កាត់កន្ទុយតាមស្តង់ដារធនាគារ: ៛ = ចំនួនគត់ (ឡើងលើ) · $ = 2 ខ្ទង់ (ឡើងលើ) */
+function conv(a){if(acc===cur)return a;if(cur==='USD')return Math.ceil(a*RATE-1e-9);return Math.ceil(a/RATE*100-1e-9)/100;}
+function msg(m){var t=$('pyT');t.textContent=m;t.hidden=false;clearTimeout(tT);tT=setTimeout(function(){t.hidden=true;},2400);}
+function tlv(x){var o={},i=0;while(i+4<=x.length){var t=x.substr(i,2),l=parseInt(x.substr(i+2,2),10);if(isNaN(l))return null;var v=x.substr(i+4,l);if(v.length<l)return null;o[t]=v;i+=4+l;}return o;}
+var BANKS={aclb:{n:'ACLEDA',c:'#1d2a5b',l:'data:image/jpeg;base64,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'},abaa:{n:'ABA',c:'#005f7e',l:'data:image/jpeg;base64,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'},wing:{n:'Wing',c:'#6fa800'}};
+function bankOf(o){for(var t=26;t<=51;t++){var v=o[String(t)];if(!v)continue;var q=tlv(v);if(!q||!q['00'])continue;var id=q['00'],at=id.indexOf('@');if(at<0&&!q['02'])continue;
+  var code=at>=0?id.slice(at+1).toLowerCase():'',b=BANKS[code];return{code:code,name:q['02']||(b?b.n:code.toUpperCase()),color:b?b.c:'#667',logo:b&&b.l?b.l:''};}return null;}
+window.parseKhqr=function(raw){var o=tlv(raw);if(!o||!o['00']||!o['59'])return null;var amt=o['54']?parseFloat(o['54']):0;return{name:o['59'],amount:amt>0?amt:0,cur:o['53']==='840'?'USD':'KHR',bank:bankOf(o)};};
+function syncBal(){if(window.khqrBalance){var b=window.khqrBalance();PAYBAL.KHR=b.KHR;PAYBAL.USD=b.USD;}}
+function fmtB(n,c){return Number(n)>0?fmt(n,c):'0';}
+function fmt(n,c){if(!isFinite(n))n=0;var p=Number(n).toFixed(2).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');return p.join('.');}
+function show(){syncBal();var v=str===''?'0':str,pr=v.split('.');var d=pr[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+(pr.length>1?'.'+pr[1]:'');
+ $('pyAmt').textContent=d;$('pyAmtBox').classList.toggle('z',str==='');var sy=cur==='USD'?'$':'៛';$('pyCu').textContent=sy;$('pyCoin').textContent=sy;
+ $('pyGo').disabled=!(parseFloat(str)>0);
+ [].forEach.call(document.querySelectorAll('#pyTg button'),function(b){b.classList.toggle('on',b.getAttribute('data-c')===cur);});
+ $('pyTg').classList.toggle('lk',locked);
+ $('pyAcc').firstChild.nodeValue=ACCNO[acc]+' | '+acc+' ';}
+function initials(n){var w=n.trim().split(/\s+/).filter(Boolean);var a=w.length>1?(w[0].charAt(0)+w[1].charAt(0)):n.trim().substr(0,2);return a.toUpperCase();}
+window.openKhqrPay=function(info){window._pyInfo=info;cur=info.cur;acc=cur;str=info.amount?String(info.amount):'';locked=!!info.amount;note='';$('pyNoteT').textContent='ចំណាំ';
+ $('pyNm').textContent=info.name;var bk=info.bank,av=$('pyAv');av.textContent=initials(info.name);av.style.background=(bk&&bk.color)?bk.color:'#e1232e';
+ if(bk&&(bk.logo||bk.code)){var im=new Image();im.alt=bk.name||'';im.onload=function(){av.textContent='';av.appendChild(im);};im.src=bk.logo||('/banks/'+encodeURIComponent(bk.code)+'.png');}
+ $('pySh').hidden=true;$('pyNs').hidden=true;py.hidden=false;py.scrollTop=0;show();};
+$('pyBack').onclick=function(){py.hidden=true;};
+[].forEach.call(document.querySelectorAll('#pyTg button'),function(b){b.onclick=function(){var c=b.getAttribute('data-c');if(locked||c===cur)return;cur=c;acc=c;str='';show();};});
+[].forEach.call(document.querySelectorAll('.pyg button'),function(b){b.onclick=function(){if(locked){return;}var k=b.getAttribute('data-k');
+ if(k==='del'){str=str.slice(0,-1);}
+ else if(k==='.'){if(cur==='USD'&&str.indexOf('.')<0)str=(str===''?'0':str)+'.';}
+ else{var pr=str.split('.');if(pr.length>1&&pr[1].length>=2)return;if(str.replace('.','').length>=12)return;str=(str==='0'?'':str)+k;}
+ show();};});
+function pyList(){[].forEach.call(document.querySelectorAll('.pyac'),function(x){x.classList.toggle('on',x.getAttribute('data-c')===acc);});}
+function pyOpenAcc(){pyList();$('pySh').hidden=false;}
+$('pyRow').onclick=pyOpenAcc;$('pyRow').onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pyOpenAcc();}};
+$('pySh').onclick=function(e){if(e.target===this)this.hidden=true;};
+[].forEach.call(document.querySelectorAll('.pyac'),function(x){x.onclick=function(){var c=x.getAttribute('data-c');
+ if(locked){acc=c;}else{if(c!==cur){cur=c;str='';}acc=cur;}$('pySh').hidden=true;show();};});
+$('pyNote').onclick=function(){$('pyNi').value=note;$('pyNs').hidden=false;setTimeout(function(){$('pyNi').focus();},60);};
+$('pyNs').onclick=function(e){if(e.target===this)this.hidden=true;};
+$('pyNok').onclick=function(){note=$('pyNi').value.trim().slice(0,60);$('pyNoteT').textContent=note||'ចំណាំ';$('pyNs').hidden=true;};
+$('pyNi').onkeydown=function(e){if(e.key==='Enter')$('pyNok').click();};
+$('pyGo').onclick=function(){syncBal();var a=parseFloat(str);if(!(a>0))return;var ch=conv(a),bal=acc==='USD'?PAYBAL.USD:PAYBAL.KHR;if(ch>bal){msg('សមតុល្យមិនគ្រប់គ្រាន់');return;}
+ function finishPay(){
+ if(window.khqrSpend)window.khqrSpend(acc,ch);syncBal();
+ var d=new Date(),z=function(n){return(n<10?'0':'')+n;};
+ var KM=['\u1798\u1780\u179a\u17b6','\u1780\u17bb\u1798\u17d2\u1797\u17c8','\u1798\u17b8\u1793\u17b6','\u1798\u17c1\u179f\u17b6','\u17a7\u179f\u1797\u17b6','\u1798\u17b7\u1790\u17bb\u1793\u17b6','\u1780\u1780\u17d2\u1780\u178a\u17b6','\u179f\u17b8\u17a0\u17b6','\u1780\u1789\u17d2\u1789\u17b6','\u178f\u17bb\u179b\u17b6','\u179c\u17b7\u1785\u17d2\u1786\u17b7\u1780\u17b6','\u1792\u17d2\u1793\u17bc'];
+ var n=new Date(),p2=function(x){return(x<10?'0':'')+x;},h12=n.getHours()%12||12,ap=n.getHours()<12?'AM':'PM',mi=p2(n.getMinutes());
+ var sh=n.getDate()+' '+KM[n.getMonth()]+' | '+h12+':'+mi+' '+ap;
+ var inf0=window._pyInfo||{},bn=(inf0.bank&&inf0.bank.name)||'Bakong';
+ var chg=fmt(a,cur).replace(/\.00$/,'');
+ $('pokA').innerHTML='-'+chg+' <small>'+(cur==='USD'?'USD':'KHR')+'</small>';
+ $('pokN').textContent=$('pyNm').textContent;
+ var pa=$('pokAv');pa.innerHTML=$('pyAv').innerHTML;pa.style.background=$('pyAv').style.background;
+ $('pokT1').textContent=$('pokT2').textContent=$('pokT3').textContent=sh;
+ $('pokD').textContent=KM[n.getMonth()]+' '+n.getDate()+', '+n.getFullYear()+' | '+p2(n.getHours()%12||12)+':'+mi+ap;
+ var hx='';for(var q=0;q<8;q++)hx+='0123456789abcdef'.charAt(Math.floor(Math.random()*16));$('pokH').textContent=hx;
+ $('pokB').textContent=bn;
+ $('pokF').textContent='KOB PANHA ('+ACCNO[acc]+')';
+ var tr='';for(var r=0;r<11;r++)tr+=(r?Math.floor(Math.random()*10):1+Math.floor(Math.random()*9));$('pokR').textContent=tr;
+ $('pokNL').hidden=$('pokNt').hidden=!note;$('pokNt').textContent=note;
+ $('pyOk').hidden=false;}
+ if(window.khqrRequirePin){window.khqrRequirePin(finishPay);}else{finishPay();}
+};
+$('pokSh').onclick=$('pokDl').onclick=function(){msg('\u1798\u17b7\u1793\u1798\u17b6\u1793\u1780\u17d2\u1793\u17bb\u1784\u1791\u1798\u17d2\u179a\u1784\u17cb\u179f\u17b6\u1780\u179b\u17d2\u1794\u1784');};
+$('pokX').onclick=function(){$('pyOk').hidden=true;py.hidden=true;str='';note='';show();};
+
+})();</script>
+<script>setTimeout(function(){var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content','#0a9cb0');},1500);</script>
+<div id="vPin" hidden role="dialog" aria-modal="true" aria-label="បញ្ចូលលេខសម្ងាត់"><div class="cv" id="pinCv">
+  <button type="button" class="pb" id="pinBack">បោះបង់</button>
+  <div class="pl"><svg viewBox="0 0 22 24" aria-hidden="true"><path d="M6 10V7.500a5 5 0 0 1 10 0V10" fill="none" stroke="#cdbb9a" stroke-width="2.600" stroke-linecap="round"/><rect x="1.500" y="9.500" width="19" height="13.500" rx="3.200" fill="#cdbb9a"/><circle cx="11" cy="15.500" r="2" fill="#3a4a55"/></svg><b>****</b></div>
+  <div class="pm" id="pinMsg">បញ្ចូលលេខសម្ងាត់របស់អ្នកដើម្បីបញ្ជាក់</div>
+  <div class="pd" id="pinDots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="pk" id="pinKeys"><button type="button" data-k="1">1</button><button type="button" data-k="2">2</button><button type="button" data-k="3">3</button><button type="button" data-k="4">4</button><button type="button" data-k="5">5</button><button type="button" data-k="6">6</button><button type="button" data-k="7">7</button><button type="button" data-k="8">8</button><button type="button" data-k="9">9</button><button type="button" data-k="C">C</button><button type="button" data-k="0">0</button><button type="button" data-k="D" aria-label="លុប"><svg viewBox="0 0 28 22" width="32" height="26" aria-hidden="true"><path d="M9 1.500h15a2.500 2.500 0 0 1 2.500 2.500v14a2.500 2.500 0 0 1-2.500 2.500H9L1.500 11z" fill="#fff"/><path d="M13.500 7.500l7 7M20.500 7.500l-7 7" stroke="#2b3947" stroke-width="2.400" stroke-linecap="round"/></svg></button></div>
+  <div class="pf"><button type="button" id="pinForgot">ភ្លេចលេខសម្ងាត់</button><button type="button" id="pinCancel">បោះបង់</button></div>
+  <div class="pes" id="pinErr" hidden><div class="pec"><p>ប្រពន្ធខុសបច្ចេកទេស៏ សូមព្យាយាមម្តងទើតនៅពេលក្រាយ</p><div class="pef"><code id="pinErrC">-</code><button type="button" id="pinErrOk">យល់ព្រម</button></div></div></div>
+</div></div>
+<script>(function(){
+var PIN='881937',p=document.getElementById('vPin'),dots=[].slice.call(p.querySelectorAll('.pd i')),dw=document.getElementById('pinDots'),msg=document.getElementById('pinMsg'),v='',ok=null,lock=false;
+var q=document.querySelector('.hx[data-t="qr"]'),orig=q&&q.onclick;
+/* វាយលេខសម្ងាត់ត្រូវ → មិនសួរម្តងទៀតរយៈពេល 5 នាទី (រាប់ពីពេលវាយត្រូវ) */
+var PK='khqr_pin_ok',WIN=5*60*1000;
+function pinFresh(){try{var t=Number(sessionStorage.getItem(PK));return t>0&&Date.now()-t<WIN&&Date.now()>=t;}catch(e){return pinAt>0&&Date.now()-pinAt<WIN;}}
+var pinAt=0;
+function pinMark(){pinAt=Date.now();try{sessionStorage.setItem(PK,String(pinAt));}catch(e){}}
+function draw(){dots.forEach(function(d,i){d.classList.toggle('on',i<v.length)});}
+function reset(m){v='';draw();msg.textContent=m||'បញ្ចូលលេខសម្ងាត់របស់អ្នកដើម្បីបញ្ជាក់';}
+var cv=document.getElementById('pinCv');function fit(){var w=p.clientWidth||innerWidth,h=p.clientHeight||innerHeight,k=Math.min(w/360,h/752);cv.style.height=(h/k)+'px';cv.style.transform='translate('+((w-360*k)/2)+'px,0) scale('+k+')';}
+window.addEventListener('resize',function(){if(!p.hidden)fit();});
+function show(cb){ok=cb;lock=false;reset();p.hidden=false;fit();}
+window.khqrRequirePin=show;
+function hide(){p.hidden=true;v='';draw();ok=null;}
+function check(){lock=true;setTimeout(function(){
+ dw.classList.add('sk');
+ var pe=document.getElementById('pinErr'),pc=document.getElementById('pinErrC');
+ pc.textContent='['+Date.now()+'] [MAPP-SYSER]';pe.hidden=false;
+ setTimeout(function(){dw.classList.remove('sk');},380);
+ },120);}
+document.getElementById('pinErrOk').onclick=function(){document.getElementById('pinErr').hidden=true;reset();lock=false;};
+[].forEach.call(p.querySelectorAll('#pinKeys button'),function(b){b.onclick=function(){if(lock)return;var k=b.getAttribute('data-k');if(k==='C'){v='';draw();return;}if(k==='D'){v=v.slice(0,-1);draw();return;}if(v.length>=6)return;v+=k;draw();if(v.length===6)check();};});
+document.getElementById('pinBack').onclick=document.getElementById('pinCancel').onclick=hide;
+document.getElementById('pinForgot').onclick=function(){msg.textContent='សូមទាក់ទងអ្នកគ្រប់គ្រង';};
+/* បិទ PIN: ចុច ABA ស្គែន បើកកាមេរ៉ាភ្លាម */
+})();</script>
+<script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});</script><script>(function(){var t=document.getElementById("hxt"),h=null;[].forEach.call(document.querySelectorAll(".tsoon"),function(b){b.onclick=function(){if(!t)return;t.textContent="មុខងារនេះនឹងមកដល់ឆាប់ៗ";t.hidden=false;clearTimeout(h);h=setTimeout(function(){t.hidden=true;},1800);};});})();</script>
+<script>document.getElementById("wIn").onclick=function(){document.getElementById("qbtn").click();};</script>
+<script>
+(function(){
+var f=document.getElementById('vForm'),m=document.getElementById('avM'),a=document.getElementById('avS'),h=f&&f.querySelector('.sh');
+if(!f||!m||!a||!h)return;
+function img(){try{var b=getComputedStyle(a).backgroundImage;if(b&&b!=='none')m.style.backgroundImage=b;}catch(e){}}
+img();window.addEventListener('load',img);
+var raf=0;
+function upd(){raf=0;
+  var hb=h.getBoundingClientRect().bottom,top=a.getBoundingClientRect().top;
+  var p=(hb+14-top)/64;p=p<0?0:p>1?1:p;
+  f.style.setProperty('--p',p.toFixed(3));f.classList.toggle('sc',p>.5);
+}
+function req(){if(!raf)raf=requestAnimationFrame(upd);}
+f.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);
+m.addEventListener('click',function(){f.scrollTo({top:0,behavior:'smooth'});});
+upd();
+})();
+</script>
+<script>
+(function(){
+/* បន្ថែមបដាថ្មី: ដាក់រូបក្នុង public/promo/ ហើយបន្ថែមជួរនៅទីនេះ { img:'/promo/1.jpg', href:'https://...' } */
+var PROMO=[
+ {img:'/promo/1.jpg'},
+ {img:'/promo/2.jpg'},
+ {img:'/promo/3.jpg'},
+ {img:'/promo/4.jpg'}
+/* បដាអត្ថបទចាស់ (ដាក់ត្រឡប់វិញបើចង់បាន):
+
+ {t:'ទទួលប្រាក់ងាយៗ តាម KHQR',d:'បង្កើត QR ភ្លាមៗ ទទួលបានគ្រប់ធនាគារ',bg:'linear-gradient(120deg,#0d3b66 0%,#1a7f8f 55%,#25b07a 100%)'},
+ {t:'សុវត្ថិភាព និងរហ័ស',d:'ផ្ទៀងផ្ទាត់ការបង់ប្រាក់ស្វ័យប្រវត្តិ តាម Bakong',bg:'linear-gradient(120deg,#3b2a8c 0%,#2f6bd6 60%,#22b8f0 100%)'},
+ {t:'QR ថេរ មិនផុតកំណត់',d:'ប្រើបានរហូត សម្រាប់ហាង និងការលក់ប្រចាំថ្ងៃ',bg:'linear-gradient(120deg,#8a1c4a 0%,#d4503f 60%,#f2a33a 100%)'}
+
+*/
+];
+var t=document.getElementById('pmt'),d=document.getElementById('pmd');
+if(!t||!d)return;
+PROMO.forEach(function(p,i){
+ var a=document.createElement(p.href?'a':'div');a.className='pms';
+ if(p.href){a.href=p.href;a.target='_blank';a.rel='noopener';}
+ if(p.img){var im=new Image();im.src=p.img;im.alt='';im.loading=i?'lazy':'eager';a.appendChild(im);}
+ else{a.style.background=p.bg||'#0d3b66';var c=document.createElement('div');c.className='pmc';c.innerHTML='<b></b><span></span>';c.firstChild.textContent=p.t||'';c.lastChild.textContent=p.d||'';a.appendChild(c);}
+ t.appendChild(a);
+ var o=document.createElement('i');if(!i)o.className='on';d.appendChild(o);
+});
+if(PROMO.length<2){d.hidden=true;return;}
+var n=PROMO.length,cur=0,tm=null,hold=0;
+function go(i){cur=(i+n)%n;t.scrollTo({left:cur*t.clientWidth,behavior:'smooth'});}
+function mark(){var i=Math.round(t.scrollLeft/(t.clientWidth||1));cur=i;[].forEach.call(d.children,function(o,k){o.className=k===i?'on':'';});}
+t.addEventListener('scroll',function(){clearTimeout(t._s);t._s=setTimeout(mark,60);mark();},{passive:true});
+function play(){clearInterval(tm);tm=setInterval(function(){if(!hold&&!document.hidden)go(cur+1);},4500);}
+['touchstart','pointerdown','mousedown'].forEach(function(e){t.addEventListener(e,function(){hold=1;},{passive:true});});
+['touchend','pointerup','mouseup','touchcancel','mouseleave'].forEach(function(e){t.addEventListener(e,function(){hold=0;play();},{passive:true});});
+play();
+})();
+</script>
+<script>(function(){var FQ=[{n:'Kobpanha',l:'/smart.svg'}],c=document.getElementById('fqc');if(!c)return;
+FQ.forEach(function(f){var b=document.createElement('button');b.type='button';b.className='fqk';b.setAttribute('role','listitem');
+var im=document.createElement('img');im.src=f.l;im.alt='';var sp=document.createElement('span');sp.textContent=f.n;b.appendChild(im);b.appendChild(sp);c.appendChild(b);});})();</script>
+</body>
+</html>

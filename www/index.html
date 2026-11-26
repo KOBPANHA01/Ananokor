@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KHQR Pay</title>
+<style>
+  html,body{height:100%;margin:0;background:#403f84;color:#fff;font-family:system-ui,sans-serif;
+    display:flex;align-items:center;justify-content:center;text-align:center}
+  #boot{padding:20px}
+  .dot{width:44px;height:44px;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;
+    border-radius:50%;margin:0 auto 16px;animation:spin 1s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  #err{color:#ffd6d6;font-size:13px;margin-top:10px;white-space:pre-wrap;max-width:320px}
+</style>
+</head>
+<body>
+  <div id="boot">
+    <div class="dot"></div>
+    <div>កំពុងចាប់ផ្ដើម KHQR Pay…</div>
+    <div id="err"></div>
+  </div>
+<script type="text/javascript" src="cordova.js"></script>
+<script>
+  var LOCAL_PORT = 8088;
+  var LOCAL_URL = 'http://localhost:' + LOCAL_PORT + '/';
+  var started = false;
+
+  function log(msg){ var e=document.getElementById('err'); e.textContent += '\n'+msg; }
+
+  function tryLoad(attemptsLeft){
+    fetch(LOCAL_URL, {cache:'no-store'}).then(function(){
+      window.location.href = LOCAL_URL;
+    }).catch(function(){
+      if (attemptsLeft <= 0){
+        log('Server មិនទាន់ឆ្លើយតប។ សូមបិទបើក App ម្តងទៀត។');
+        return;
+      }
+      setTimeout(function(){ tryLoad(attemptsLeft - 1); }, 700);
+    });
+  }
+
+  document.addEventListener('deviceready', function () {
+    try {
+      var nodejs = cordova.require('nodejs-mobile-cordova');
+      nodejs.channel.setListener('error', function (data) { log('Node error: ' + data); });
+      nodejs.start('main.js', function (err) {
+        if (err) { log('ចាប់ផ្ដើម Node.js មិនបាន: ' + err); return; }
+        started = true;
+        tryLoad(25); // រង់ចាំរហូតដល់ ~18s ឲ្យ server listen
+      });
+    } catch (e) {
+      log('nodejs-mobile-cordova plugin មិនមាន: ' + e.message);
+    }
+  }, false);
+
+  // ប្រសិនបើ deviceready មិនបាន fire ក្នុង 8s (ឧ. test ក្នុង browser ធម្មតា)
+  setTimeout(function(){ if(!started) log('កំពុងរង់ចាំ deviceready…'); }, 8000);
+</script>
+</body>
+</html>
